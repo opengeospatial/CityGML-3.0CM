@@ -1,6 +1,6 @@
-[[req_generics_boundaries]]
-[width="90%",cols="2,6"]
-|===
-^|*Requirement  {counter:req-id}* |*/req/generics/boundaries* 
-2+|<<generics-boundaries-table>> lists the surfaces that are allowed as thematic surface boundaries of the space classes defined in the Generics module. An Implementation Specification SHALL only support the boundaries described in <<generics-boundaries-table>>
-|===
+[requirement,type="general",id="req_generics_boundaries",obligation="requirement"]
+====
+_/req/generics/boundaries_
+
+<<generics-boundaries-table>> lists the surfaces that are allowed as thematic surface boundaries of the space classes defined in the Generics module. An Implementation Specification SHALL only support the boundaries described in <<generics-boundaries-table>>
+====

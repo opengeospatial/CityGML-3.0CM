@@ -1,0 +1,61 @@
+= OGC City Geography Markup Language (CityGML) Part 1: Conceptual Model Standard
+:doctype: standard
+:encoding: utf-8
+:lang: en
+:status: approved
+:committee: technical
+:docnumber: 20-010
+:external-id: http://www.opengis.net/doc/IS/CityGML-1/3.0
+:received-date: 2021-03-02
+:approved-date: 2021-06-04
+:issued-date: 2021-06-04
+:published-date: 2021-09-13
+:fullname: Thomas H. Kolbe
+:fullname_2: Tatjana Kutzner
+:fullname_3: Carl Stephen Smyth
+:fullname_4: Claus Nagel
+:fullname_5: Carsten Roensdorf
+:fullname_6: Charles Heazel
+:docsubtype: Conceptual Model
+:keywords: ogcdoc, OGC document, CityGML, 3D city models
+:submitting-organizations: HeazelTech LLC; Institut national de l'information géographique et forestière (IGN); OpenSitePlan; Technical University of Munich; Ordnance Survey; Virtual City Systems
+:mn-document-class: ogc
+:mn-output-extensions: xml,html,pdf
+:pdf-uri: ./20-010.pdf
+:local-cache-only:
+:data-uri-image:
+:edition: 3.0
+:xrefstyle: short
+
+////
+Make sure to complete each included document
+////
+include::sections/clause_0_front_material.adoc[]
+
+//include::sections/clause_1_introduction.adoc[]
+
+include::sections/clause_2_scope.adoc[]
+
+include::sections/clause_3_conformance.adoc[]
+
+include::sections/clause_4_references.adoc[]
+
+include::sections/clause_5_terms_and_definitions.adoc[]
+
+include::sections/clause_6_conventions.adoc[]
+
+include::sections/clause_7_overview.adoc[]
+
+include::sections/clause_8_conceptual_model.adoc[]
+
+include::sections/clause_9_data-dictionary.adoc[]
+
+include::sections/clause_10_application_domain_extension.adoc[]
+
+include::sections/annex-ats.adoc[]
+
+include::sections/annex-history.adoc[]
+
+include::sections/annex-glossary.adoc[]
+
+include::sections/annex-bibliography.adoc[]

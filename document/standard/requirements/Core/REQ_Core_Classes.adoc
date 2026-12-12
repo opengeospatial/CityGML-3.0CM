@@ -1,12 +1,13 @@
-[[req_core_classes]]
-[width="90%",cols="2,6"]
-|===
-^|*Requirement  {counter:req-id}* |*/req/core/classes* 
-2+|For each UML class defined or referenced in the Core Package:
-^|A |The Implementation Specification SHALL contain an element which represents the same concept as that defined for the UML class.
-^|B |The Implementation Specification SHALL represent associations with the same source, target, direction, roles, and multiplicities as those of the UML class.
-^|C |The implementation Specification SHALL represent the attributes of the UML class including the name, definition, type, and multiplicity.
-^|D |The implementation Specification SHALL represent the attributes of all superclasses of the UML class including the name, definition, type, and multiplicity.
-^|E |The implementation Specification SHALL represent the associations of all superclasses of the UML class including the source, target, direction, roles, and multiplicity.
-^|F |The Implementation Specification SHALL specify how an implementation observes all constraints the Conceptual Model imposes on the UML class.
-|===
+[requirement,type="general",id="req_core_classes",obligation="requirement"]
+====
+_/req/core/classes_
+
+For each UML class defined or referenced in the Core Package:
+
+. The Implementation Specification SHALL contain an element which represents the same concept as that defined for the UML class.
+. The Implementation Specification SHALL represent associations with the same source, target, direction, roles, and multiplicities as those of the UML class.
+. The implementation Specification SHALL represent the attributes of the UML class including the name, definition, type, and multiplicity.
+. The implementation Specification SHALL represent the attributes of all superclasses of the UML class including the name, definition, type, and multiplicity.
+. The Implementation Specification SHALL represent the associations of all superclasses of the UML class including the source, target, direction, roles, and multiplicity.
+. The Implementation Specification SHALL specify how an implementation observes all constraints the Conceptual Model imposes on the UML class.
+====

@@ -1,9 +1,12 @@
-[[rc_tunnel]]
-[cols="1,4",width="90%"]
-|===
-2+|*Requirements Class* {set:cellbgcolor:#CACCCE}
-2+|http://www.opengis.net/spec/CityGML-1/3.0/req/req-class-tunnel {set:cellbgcolor:#FFFFFF}
-|Target type |Implementation Specification
-|Dependency |<<rc_core,/req/req-class-core>>
-|Dependency |<<rc_construction,/req/req-class-construction>>
-|===
+[requirement,type="class",id="rc_tunnel",obligation="requirement"]
+====
+_http://www.opengis.net/spec/CityGML-1/3.0/req/req-class-tunnel_
+
+Target type: Implementation Specification
+
+[dependency]
+--
+* <<rc_core,/req/req-class-core>>
+* <<rc_construction,/req/req-class-construction>>
+--
+====

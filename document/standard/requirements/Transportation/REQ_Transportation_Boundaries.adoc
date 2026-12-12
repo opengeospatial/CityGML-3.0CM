@@ -1,6 +1,6 @@
-[[req_transportation_boundaries]]
-[width="90%",cols="2,6"]
-|===
-^|*Requirement  {counter:req-id}* |*/req/transportation/boundaries* 
-2+|<<transportation-boundaries-table>> lists the surfaces that are allowed as thematic surface boundaries of the space classes defined in the Transportation module. An Implementation Specification SHALL only support the boundaries described in <<transportation-boundaries-table>>
-|===
+[requirement,type="general",id="req_transportation_boundaries",obligation="requirement"]
+====
+_/req/transportation/boundaries_
+
+<<transportation-boundaries-table>> lists the surfaces that are allowed as thematic surface boundaries of the space classes defined in the Transportation module. An Implementation Specification SHALL only support the boundaries described in <<transportation-boundaries-table>>
+====

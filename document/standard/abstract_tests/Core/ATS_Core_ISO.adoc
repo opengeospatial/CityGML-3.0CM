@@ -1,10 +1,14 @@
-[[ats_Core_iso-restrictions]]
-[width="90%",cols="2,6a"]
-|===
-^|*Abstract Test {counter:ats-id}* |*/ats/Core/isorestrictions* 
-^|Test Purpose |To validate that none of the restrictions which the CityGML Conceptual Model imposes on ISO classes are violated by an Implementation Specification.
-^|Requirement |<<req_Core_iso-restrictions,/req/Core/isorestrictions>>
-^|Test Method |Manual Inspection
-^|A |For each instance of the GM_Solid class, validate that there are no interior boundaries associated with that instance.
-^|B |For each instance of a class descended from the GM_Solid class, validate that there are no interior boundaries associated with that instance.
-|===
+[abstract_test,id="ats_Core_iso-restrictions",obligation="requirement"]
+====
+_/ats/Core/isorestrictions_
+
+test-purpose:: To validate that none of the restrictions which the CityGML Conceptual Model imposes on ISO classes are violated by an Implementation Specification.
+
+requirement:: <<req_Core_iso-restrictions>>
+
+test-method:: Manual Inspection
+
+description::
+. For each instance of the GM_Solid class, validate that there are no interior boundaries associated with that instance.
+. For each instance of a class descended from the GM_Solid class, validate that there are no interior boundaries associated with that instance.
+====

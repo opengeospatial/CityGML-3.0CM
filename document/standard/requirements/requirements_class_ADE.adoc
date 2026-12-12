@@ -1,8 +1,11 @@
-[[rc_ade]]
-[cols="1,4",width="90%"]
-|===
-2+|*Requirements Class* {set:cellbgcolor:#CACCCE}
-2+|http://www.opengis.net/spec/CityGML-1/3.0/req/req-class-ade {set:cellbgcolor:#FFFFFF}
-|Target type |Conceptual Model
-|Dependency |<<rc_core,/req/req-class-core>>
-|===
+[requirement,type="class",id="rc_ade",obligation="requirement"]
+====
+_http://www.opengis.net/spec/CityGML-1/3.0/req/req-class-ade_
+
+Target type: Conceptual Model
+
+[dependency]
+--
+* <<rc_core,/req/req-class-core>>
+--
+====

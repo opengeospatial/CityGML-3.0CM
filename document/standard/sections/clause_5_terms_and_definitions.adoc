@@ -1,0 +1,192 @@
+[[terms-and-definitions-section]]
+== Terms, Definitions and abbreviated terms
+
+=== Terms and Definitions
+
+[[d2d-data-definition]]
+==== 2D data +
+geometry of features is represented in a two-dimensional space +
+
+NOTE: In other words, the geometry of 2D data is given using (X,Y) coordinates. +
+
+[.source]
+[INSPIRE D2.8.III.2, definition 1]
+
+[[d2-5d-data-definition]]
+==== 2.5D data +
+geometry of features is represented in a three-dimensional space with the constraint that, for each (X,Y) position, there is only one Z +
+
+[.source]
+[INSPIRE D2.8.III.2, definition 2]
+
+[[d3d-data-definition]]
+==== 3D data +
+Geometry of features is represented in a three-dimensional space. +
+
+[.source]
+[INSPIRE D2.8.III.2, definition 3]
+
+[[application-schema-definition]]
+==== application schema +
+A set of <<conceptual-schema-definition,conceptual schema>> for data required by one or more applications. An application schema contains selected parts of the base schemas presented in the ORM Information Viewpoint. Designers of application schemas may extend or restrict the types defined in the base schemas to define appropriate types for an application domain. Application schemas are information models for a specific information community. +
+
+[.source]
+OGC Definitions Register at link:http://www.opengis.net/def/glossary/term/ApplicationSchema[]
+
+[[codelist-definition]]
+==== codelist +
+A value domain including a code for each permissible value.
+
+[[conceptual-model-definition]]
+==== conceptual model +
+model that defines concepts of a universe of discourse +
+
+[.source]
+[ISO 19101-1:2014, 4.1.5]
+
+[[conceptual-schema-definition]]
+==== conceptual schema
+
+. formal description of a <<conceptual-model-definition,conceptual model>> +
+
+[.source]
+[ISO 19101-1:2014, 4.1.6]
+. base schema. Formal description of the model of any geospatial information. <<application-schema-definition,Application schemas>> are built from conceptual schemas. +
+
+[.source]
+OGC Definitions Register at link:http://www.opengis.net/def/glossary/term/ConceptualSchema[]
+
+[[implementation-specification-definition]]
+==== Implementation Specification +
+Specified on the OGC Document Types Register 
+
+[.source]
+link:http://www.opengis.net/def/doc-type/is[]
+
+[[levels-of-detail-definition]]
+==== levels of detail +
+quantity of information that portrays the real world +
+
+NOTE: The concept comprises data capturing rules of spatial object types, the accuracy and the types of geometries, and other aspects of a data specification. In particular, it is related to the notions of scale and resolution. +
+
+[.source]
+[INSPIRE Glossary]
+
+[[life-cycle-information-definition]]
+==== life-cycle information +
+set of properties of a spatial object that describe the temporal characteristics of a version of a spatial object or the changes between versions +
+
+[.source]
+[INSPIRE Glossary]
+
+[[mda-platform-definition]]
+==== Platform (Model Driven Architecture) +
+the set of resources on which a system is realized. +
+
+[.source]
+[Object Management Group, Model Driven Architecture Guide rev. 2.0]
+
+[[pim-definition]]
+==== Platform Independent Model +
+a model that is independent of a specific platform +
+
+[.source]
+[Object Management Group, Model Driven Architecture Guide rev. 2.0]
+
+[[psm-definition]]
+==== Platform Specific Model +
+a model of a system that is defined in terms of a specific platform +
+
+[.source]
+[Object Management Group, Model Driven Architecture Guide rev. 2.0]
+
+
+=== Abbreviated terms
+
+AEC:: Architecture, Engineering, Construction
+
+ALKIS:: German National Standard for Cadastral Information
+
+ATKIS:: German National Standard for Topographic and Cartographic Information
+    
+B-Rep:: Boundary Representation
+
+BIM:: Building Information Modeling
+
+bSI:: buildingSMART International
+
+CAD:: Computer Aided Design
+
+COLLADA:: Collaborative Design Activity
+
+CSG:: Constructive Solid Geometry
+
+DTM:: Digital Terrain Model
+
+DXF:: Drawing Exchange Format
+
+ESRI:: Environmental Systems Research Institute
+
+EuroSDR:: European Spatial Data Research Organisation
+
+FM:: Facility Management
+
+GDF:: Geographic Data Files
+
+GDI:: NRW Geodata Infrastructure North-Rhine Westphalia
+
+GDI-DE:: Spatial Data Infrastructure Germany (Geodateninfrastruktur Deutschland)
+
+GML:: Geography Markup Language
+
+IAI:: International Alliance for Interoperability (now buildingSMART International (bSI))
+
+IETF:: Internet Engineering Task Force
+
+IFC:: Industry Foundation Classes
+
+IoT:: Internet of Things
+
+ISO:: International Organization for Standardisation
+
+ISO/TC211:: ISO Technical Committee 211
+
+LOD:: Levels of Detail
+
+MQTT:: Message Queuing Telemetry Transport
+
+NBIMS:: National Building Information Model Standard
+
+OASIS:: Organisation for the Advancement of Structured Information Standards
+
+OGC:: Open Geospatial Consortium
+
+OSCRE:: Open Standards Consortium for Real Estate
+
+SIG:: Special Interest Group 3D of the GDI-DE
+
+TIC:: Terrain Intersection Curve
+
+TIN:: Triangulated Irregular Network
+
+UML:: Unified Modeling Language
+
+URI:: Uniform Resource Identifier
+
+VRML:: Virtual Reality Modeling Language
+
+WFS:: OGC Web Feature Service
+
+W3C:: World Wide Web Consortium
+
+W3DS:: OGC Web 3D Service
+
+xAL:: OASIS extensible Address Language
+
+XML:: Extensible Markup Language
+
+X3D:: Open Standards XML-enabled 3D file format of the Web 3D Consortium
+
+2D:: Two Dimensional
+
+3D:: Three Dimensional

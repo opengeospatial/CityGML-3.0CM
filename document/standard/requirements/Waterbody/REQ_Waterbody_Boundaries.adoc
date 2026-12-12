@@ -1,6 +1,6 @@
-[[req_waterbody_boundaries]]
-[width="90%",cols="2,6"]
-|===
-^|*Requirement  {counter:req-id}* |*/req/waterbody/boundaries* 
-2+|<<waterbody-boundaries-table>> lists the surfaces that are allowed as thematic surface boundaries of the space classes defined in the Waterbody module. An Implementation Specification SHALL only support the boundaries described in <<waterbody-boundaries-table>>
-|===
+[requirement,type="general",id="req_waterbody_boundaries",obligation="requirement"]
+====
+_/req/waterbody/boundaries_
+
+<<waterbody-boundaries-table>> lists the surfaces that are allowed as thematic surface boundaries of the space classes defined in the Waterbody module. An Implementation Specification SHALL only support the boundaries described in <<waterbody-boundaries-table>>
+====

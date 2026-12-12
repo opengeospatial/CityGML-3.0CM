@@ -1,8 +1,8 @@
-[[req_Core_iso-restrictions]]
-[width="90%",cols="2,6"]
-|===
-^|*Requirement  {counter:req-id}* |*/req/Core/isorestrictions* 
-2+|ISO classes used in the CityGML Conceptual Model are subject to the following restrictions: 
-^|A |Classes derived from the GM_Solid class (ISO 19107) SHALL only include exterior boundaries. (The `interior` association on the GM_SolidBoundary shall not be defined)
-|===
+[requirement,type="general",id="req_Core_iso-restrictions",obligation="requirement"]
+====
+_/req/Core/isorestrictions_
 
+ISO classes used in the CityGML Conceptual Model are subject to the following restrictions:
+
+. Classes derived from the GM_Solid class (ISO 19107) SHALL only include exterior boundaries. (The `interior` association on the GM_SolidBoundary shall not be defined)
+====

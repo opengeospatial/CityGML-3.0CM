@@ -1,10 +1,15 @@
-[[ats_tunnel_ade_use]]
-[width="90%",cols="2,6"]
-|===
-^|*Abstract Test {counter:ats-id}* |*/ats/tunnel/ade/use* 
-^|Test Purpose |To validate that Application Data Extensions are not used unless conformance with the ADE Requirements Class can be demonstrated.
-^|Requirement |<<req_tunnel_ade_use,/req/tunnel/ade_use>>
-^|Test Method |Manual Inspection
-2+|If any ADE classes or properties are included in the Tunnel Package:
-^|A |Validate that the Implementation Specification conforms with the ADE Requirements Class.
-|===
+[abstract_test,id="ats_tunnel_ade_use",obligation="requirement"]
+====
+_/ats/tunnel/ade/use_
+
+test-purpose:: To validate that Application Data Extensions are not used unless conformance with the ADE Requirements Class can be demonstrated.
+
+requirement:: <<req_tunnel_ade_use>>
+
+test-method:: Manual Inspection
+
+description::
+If any ADE classes or properties are included in the Tunnel Package:
++
+. Validate that the Implementation Specification conforms with the ADE Requirements Class.
+====

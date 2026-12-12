@@ -1,13 +1,16 @@
-[[rc_core]]
-[cols="1,4",width="90%"]
-|===
-2+|*Requirements Class* {set:cellbgcolor:#CACCCE}
-2+|http://www.opengis.net/spec/CityGML-1/3.0/req/req-class-core {set:cellbgcolor:#FFFFFF}
-|Target type |Implementation Specification
-|Dependency |<<iso19103,ISO 19103:2015>>
-|Dependency |<<iso19107,ISO 19107:2003>>
-|Dependency |<<iso19109,ISO 19109:2015>>
-|Dependency |<<iso19111,ISO 19111:2019>>
-|Dependency |<<iso19123,ISO 19123:2005>>
-|Dependency |<<xal2,OASIS xAL v3.0>>
-|===
+[requirement,type="class",id="rc_core",obligation="requirement"]
+====
+_http://www.opengis.net/spec/CityGML-1/3.0/req/req-class-core_
+
+Target type: Implementation Specification
+
+[dependency]
+--
+* <<iso19103,ISO 19103:2015>>
+* <<iso19107,ISO 19107:2003>>
+* <<iso19109,ISO 19109:2015>>
+* <<iso19111,ISO 19111:2019>>
+* <<iso19123,ISO 19123:2005>>
+* <<xal2,OASIS xAL v3.0>>
+--
+====

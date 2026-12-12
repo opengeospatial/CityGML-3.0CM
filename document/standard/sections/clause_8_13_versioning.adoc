@@ -1,0 +1,39 @@
+[[rc_versioning_section]]
+=== Versioning
+
+include::../requirements/requirements_class_versioning.adoc[]
+
+The Versioning module defines the concepts that enable representing multiple versions of a city model. A specific version represents a defined state of a city model consisting of the dedicated versions of all city object instances that belong to the respective city model version. Each version can be complemented by version transitions that describe the change of the state of a city model from one version to another and that give the reason for the change and the modifications applied.
+
+By using the Versioning module, slow changes over a long time period with respect to cities and city models can be represented. This includes the creation and termination of objects (e.g., construction or demolition of sites, planting of trees, construction of new roads), structural changes of objects (e.g., extension of buildings), and changes in the status of an object (e.g., change of building owner, change of the traffic direction of a road to a one-way street). In this way, the history or evolution of cities and city models can be modeled, parallel or alternative versions of cities and city models can be managed, and changes of geometries and thematic properties of individual city objects over time can be tracked.
+
+The UML diagram of the Versioning module is depicted in <<versioning-uml>>. A detailed discussion of this Requirements Class can be found in the  link:http://docs.opengeospatial.org/DRAFTS/20-066.html#ug-model-versioning-section[OGC CityGML 3.0 Users Guide].
+
+[[versioning-uml]]
+.UML diagram of the Versioning Model.
+
+image::figures/Versioning.png[align="center"]
+
+The ADE data types provided for the Versioning module are illustrated in <<versioning-uml-ade-types>>.
+
+[[versioning-uml-ade-types]]
+.ADE classes of the CityGML Versioning module.
+image::figures/Versioning-ADE_Datatypes.png[align="center"]
+
+==== Requirements
+
+The following requirement defines the rules governing implementation of the CityGML Versioning Module as an Implementation Specification.
+
+include::../requirements/Versioning/REQ_Versioning_Classes.adoc[]
+
+The use of extension capabilities by Versioning elements is constrained by the following requirement:
+
+include::../requirements/Versioning/REQ_Versioning_ADE_Use.adoc[]
+
+==== Class Definitions
+
+include::../summaries/Versioning.adoc[]
+
+==== Additional Information
+
+Additional information about the Versioning Module can be found in the link:http://docs.opengeospatial.org/DRAFTS/20-066.html#ug-model-versioning-section[OGC CityGML 3.0 Users Guide]

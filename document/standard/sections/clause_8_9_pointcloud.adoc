@@ -1,0 +1,38 @@
+[[rc_pointcloud_section]]
+=== PointCloud
+
+include::../requirements/requirements_class_pointcloud.adoc[]
+
+The PointCloud module specifies how to encode the geometry of physical spaces and of thematic surfaces as 3D point clouds. In this way, the building hull, a room within a building or a single wall surface can be spatially represented by a point cloud only. The same applies to all other thematic feature types including transportation objects, vegetation, city furniture, etc. Point clouds can either be provided inline within a CityGML file or as reference to external point cloud files of common file types such as LAS or LAZ.
+Point clouds are represented in the UML model by the feature type _PointCloud_, which is also the only class of the PointCloud module.
+
+The UML diagram of the PointCloud module is depicted in <<pointcloud-uml>>. A detailed discussion of this Requirements Class can be found in the  link:http://docs.opengeospatial.org/DRAFTS/20-066.html#ug-model-point-cloud-section[OGC CityGML 3.0 Users Guide].
+
+[[pointcloud-uml]]
+.UML diagram of the Point Cloud Model.
+
+image::figures/PointCloud.png[align="center"]
+
+The ADE data types provided for the Point Cloud module are illustrated in <<pointcloud-uml-ade-types>>.
+
+[[pointcloud-uml-ade-types]]
+.ADE classes of the CityGML Point Cloud module.
+image::figures/PointCloud-ADE_Datatypes.png[align="center"]
+
+==== Requirements
+
+The following requirement defines the rules governing implementation of the CityGML Point Cloud Module as an Implementation Specification.
+
+include::../requirements/PointCloud/REQ_PointCloud_Classes.adoc[]
+
+The use of extension capabilities by Point Cloud elements is constrained by the following requirement:
+
+include::../requirements/PointCloud/REQ_PointCloud_ADE_Use.adoc[]
+
+==== Class Definitions
+
+include::../summaries/PointCloud.adoc[]
+
+==== Additional Information
+
+Additional information about the Point Cloud Module can be found in the link:http://docs.opengeospatial.org/DRAFTS/20-066.html#ug-model-point-cloud-section[OGC CityGML 3.0 Users Guide]
