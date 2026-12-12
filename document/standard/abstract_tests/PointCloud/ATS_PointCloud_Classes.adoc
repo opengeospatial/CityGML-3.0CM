@@ -1,15 +1,20 @@
-[[ats_pointcloud_classes]]
-[width="90%",cols="2,6a"]
-|===
-^|*Abstract Test {counter:ats-id}* |*/ats/pointcloud/classes* 
-^|Test Purpose |To validate that the Implementation Specification correctly implements the UML Classes defined in the Conceptual Model.
-^|Requirement |<<req_pointcloud_classes,/req/pointcloud/classes>>
-^|Test Method |Manual Inspection
-2+|For each UML class defined or referenced in the PointCloud Package:
-^|A |Validate that the Implementation Specification contains a data element which represents the same concept as that defined for the UML class. 
-^|B |Validate that the data element has the same relationships with other elements as those defined for the UML class. Validate that those relationships have the same source, target, direction, roles, and multiplicies as those documented in the Conceptual Model.
-^|C |Validate that the data element has the same properties (attributes) as those specified for the UML class. Validate that those properties have the same name, definition, type, and multiplicity of those documented in the Conceptual Model.
-^|D |Validate that the properties of the data element include those of all superclasses of the UML class as documented in the Conceptual Model. Validate that those properties have the same name, definition, type, and multiplicity of those documented in the Conceptual Model 
-^|E |Validate that the associations represented for the data element include those of all superclasses of the UML class as documented in the Conceptual Model. Validate that those representations have the same source, target, roles, and multiplicity of those documented in the Conceptual Model
-^|F |Validate that the Implementation Specification enforces all constraints imposed on the UML class by the Conceptual Model 
-|===
+[abstract_test,id="ats_pointcloud_classes",obligation="requirement"]
+====
+_/ats/pointcloud/classes_
+
+test-purpose:: To validate that the Implementation Specification correctly implements the UML Classes defined in the Conceptual Model.
+
+requirement:: <<req_pointcloud_classes>>
+
+test-method:: Manual Inspection
+
+description::
+For each UML class defined or referenced in the PointCloud Package:
++
+. Validate that the Implementation Specification contains a data element which represents the same concept as that defined for the UML class.
+. Validate that the data element has the same relationships with other elements as those defined for the UML class. Validate that those relationships have the same source, target, direction, roles, and multiplicies as those documented in the Conceptual Model.
+. Validate that the data element has the same properties (attributes) as those specified for the UML class. Validate that those properties have the same name, definition, type, and multiplicity of those documented in the Conceptual Model.
+. Validate that the properties of the data element include those of all superclasses of the UML class as documented in the Conceptual Model. Validate that those properties have the same name, definition, type, and multiplicity of those documented in the Conceptual Model.
+. Validate that the associations represented for the data element include those of all superclasses of the UML class as documented in the Conceptual Model. Validate that those representations have the same source, target, roles, and multiplicity of those documented in the Conceptual Model.
+. Validate that the Implementation Specification enforces all constraints imposed on the UML class by the Conceptual Model.
+====

@@ -1,13 +1,17 @@
-[[ats_ade_uml]]
-[width="90%",cols="2,6a"]
-|===
-^|*Abstract Test {counter:ats-id}* |*/ats/ade/uml* 
-^|Test Purpose |To validate that Application Domain Extensions (ADE) to the CityGML Conceptual Model are modeled correctly in UML.
-^|Requirement |<<req_ade_uml,/req/ade/uml>>
-^|Test Method |Manual Inspection
-2+|An ADE is defined as conceptual model in UML in accordance with the conceptual modelling framework of the ISO 19100 series of International Standards
-^|A |Validate that the ADE UML model adheres to the General Feature Model as specified in ISO 19109.
-^|B |Validate that the ADE UML model adheres to rules and constraints for application schemas as specified in ISO/TS 19103.
-^|C |Validate that the ADE UML model is organized into one or more UML packages having globally unique namespaces and containing all UML model elements defined by the ADE. 
-|===
+[abstract_test,id="ats_ade_uml",obligation="requirement"]
+====
+_/ats/ade/uml_
 
+test-purpose:: To validate that Application Domain Extensions (ADE) to the CityGML Conceptual Model are modeled correctly in UML.
+
+requirement:: <<req_ade_uml>>
+
+test-method:: Manual Inspection
+
+description::
+An ADE is defined as conceptual model in UML in accordance with the conceptual modelling framework of the ISO 19100 series of International Standards
++
+. Validate that the ADE UML model adheres to the General Feature Model as specified in ISO 19109.
+. Validate that the ADE UML model adheres to rules and constraints for application schemas as specified in ISO/TS 19103.
+. Validate that the ADE UML model is organized into one or more UML packages having globally unique namespaces and containing all UML model elements defined by the ADE.
+====

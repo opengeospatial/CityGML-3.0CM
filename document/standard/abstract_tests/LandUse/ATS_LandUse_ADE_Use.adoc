@@ -1,10 +1,15 @@
-[[ats_landuse_ade_use]]
-[width="90%",cols="2,6"]
-|===
-^|*Abstract Test {counter:ats-id}* |*/ats/landuse/ade/use* 
-^|Test Purpose |To validate that Application Data Extensions are not used unless conformance with the ADE Requirements Class can be demonstrated.
-^|Requirement |<<req_landuse_ade_use,/req/landuse/ade_use>>
-^|Test Method |Manual Inspection
-2+|If any ADE classes or properties are included in the LandUse Package:
-^|A |Validate that the Implementation Specification conforms with the ADE Requirements Class.
-|===
+[abstract_test,id="ats_landuse_ade_use",obligation="requirement"]
+====
+_/ats/landuse/ade/use_
+
+test-purpose:: To validate that Application Data Extensions are not used unless conformance with the ADE Requirements Class can be demonstrated.
+
+requirement:: <<req_landuse_ade_use>>
+
+test-method:: Manual Inspection
+
+description::
+If any ADE classes or properties are included in the LandUse Package:
++
+. Validate that the Implementation Specification conforms with the ADE Requirements Class.
+====

@@ -1,0 +1,76 @@
+[[conventions-section]]
+== Conventions
+
+=== Identifiers
+The normative provisions in this document are denoted by the URI
+
+http://www.opengis.net/spec/CityGML-1/3.0
+
+All requirements and conformance tests that appear in this document are denoted by partial URIs relative to this base.
+
+[[uml_notation_section]]
+=== UML Notation
+
+The CityGML Conceptual Model (CM) Standard is presented in this document through diagrams using the Unified Modeling Language (UML) static structure diagram (see Booch, et al. 1997). The UML notations used in this standard are described in the diagram in <<figure-1>>.
+
+[[figure-1]]
+.UML notation (see ISO TS 19103, Geographic information - Conceptual schema language).
+image::images/UML_Notation.png[align="center"]
+
+All associations between model elements in the CityGML Conceptual Model are uni-directional. Thus, associations in the model are navigable in only one direction. The direction of navigation is depicted by an arrowhead. In general, the context an element takes within the association is indicated by its role. The role is displayed near the target of the association. If the graphical representation is ambiguous though, the position of the role has to be drawn to the element the association points to.
+
+The following stereotypes are used in this model.
+
+* &#171;ApplicationSchema&#187; denotes a conceptual schema for data required by one  or more applications. In the CityGML Conceptual Model, every module is defined as a separate application schema to allow for modularization.
+* &#171;FeatureType&#187; represents features that are similar and exhibit common characteristics. Features are abstractions of real-world phenomena and have an identity.
+* &#171;TopLevelFeatureType&#187; denotes features that represent the main components of the conceptual model. Top-level features may be further semantically and spatially decomposed and substructured into parts.
+* &#171;Type&#187; denotes classes that are not directly instantiable, but are used as an abstract collection of operation, attribute and relation signatures. The stereotype is used in the CityGML Conceptual Model only for classes that are imported from the ISO standards 19107, 19109, 19111, and 19123.
+* &#171;ObjectType&#187; represents objects that have an identity, but are not features.
+* &#171;DataType&#187; defines a set of properties that lack identity. A data type is a classifier with no operations, whose primary purpose is to hold information.
+* &#171;Enumeration&#187; enumerates the valid attribute values in a fixed list of named literal values. Enumerations are specified in the CityGML Conceptual Model.
+* &#171;BasicType&#187; defines a basic data type.
+* &#171;CodeList&#187; enumerates the valid attribute values. In contrast to Enumeration, the list of values is open and, thus, not given inline in the CityGML UML Model. The allowed values can be provided within an external code list.
+* &#171;Union&#187; is a list of attributes. The semantics are that only one of the attributes can be present at any time.
+* &#171;Property&#187; denotes attributes and association roles. This stereotype does not add further semantics to the conceptual model, but is required to be able to add tagged values to the attributes and association roles that are relevant for the encoding.
+* &#171;Version&#187; denotes that the value of an association role that ends at a feature type is a specific version of the feature, not the feature in general.
+
+In order to enhance the readability of the CityGML UML diagrams, classes are depicted in different colors. The following coloring scheme is applied.
+
+[[figure-2]]
+.Notation for class belonging to the Requirements Class which is subject of discussion in that clause
+image:images/ColorScheme_yellow.png[Notation for class belonging to the Requirements Class which is subject of discussion in that clause]
+
+Classes painted in yellow belong to the Requirements Class which is subject of discussion in that clause of the standard in which the UML diagram is given. For example, in the context of <<rc_core_section>>, which introduces the _CityGML Core_ module, the yellow color is used to denote classes that are defined in the _CityGML Core_ Requirements Class. Likewise, the yellow classes shown in the UML diagram in <<rc_building-model_section>> are associated with the _Building_ Requirements Class that is subject of discussion in that chapter.
+
+[[figure-3]]
+.Notation for class belonging to a Requirements Class different to that associated with the yellow color
+image:images/ColorScheme_blue.png[Notation for class belonging to a Requirements Class different to that associated with the yellow color]
+
+Classes painted in blue belong to a Requirements Class different to that associated with the yellow color. In order to explicitly denote to which Requirements Class these classes belong, their class names are preceded by the UML package name of that Requirements Class. For example, in the context of the _Building_ Requirements Class, classes from the _CityGML Core_ and the _Construction_ Requirements Classes are painted in blue and their class names are preceded by _Core_ and _Construction_, respectively.
+
+[[figure-4]]
+.Notation for class defined in ISO 19107:2003, ISO 19111:2019, or ISO 19123:2005
+image:images/ColorScheme_green.png[Notation for class defined in ISO 19107:2003, ISO 19111:2019, or ISO 19123:2005]
+
+Classes painted in green are defined in the ISO standards 19107, 19111, or 19123. Their class names are preceded by the UML package name, in which the classes are defined.
+
+[[figure-5]]
+.Notation for class defined in ISO 19109:2015
+image:images/ColorScheme_grey.png[Notation for class defined in ISO 19109:2015]
+
+Classes painted in grey are defined in the ISO standard 19109. In the context of this standard, this only applies to the class _AnyFeature_. _AnyFeature_ is an instance of the metaclass _FeatureType_ and acts as super class of all classes in the CityGML UML model with the stereotype &#171;FeatureType&#187;. A metaclass is a class whose instances are classes.
+
+[[figure-6]]
+.Notation for UML notes and OCL constraints
+image:images/ColorScheme_white.png[Notation for UML notes and OCL constraints]
+
+The color white is used for notes and <<iso19507,Object Constraint Language>> (OCL) constraints that are provided in the UML diagrams.
+
+The example UML diagram in <<figure-2>> demonstrates the UML notation and coloring scheme used throughout this standard. In this example, the yellow classes are associated with the _CityGML Building_ module, the blue classes are from the _CityGML Core_ and _Construction_ modules, and the green class depicts a geometry element defined by ISO 19107.
+
+
+[[figure-7]]
+.Example UML diagram demonstrating the UML notation and coloring scheme used throughout the CityGML Standard.
+image::images/UML_Notation_Example.png[Example UML diagram demonstrating the UML notation and coloring scheme used throughout the CityGML Standard.]
+
+The UML diagrams presented in this standard can also be found in XML Metadata Interchange (XMI) format at https://github.com/opengeospatial/CityGML3-Workspace/tree/1.0/UML/CityGML

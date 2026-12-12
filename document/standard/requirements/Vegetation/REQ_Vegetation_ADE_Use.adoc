@@ -1,6 +1,6 @@
-[[req_vegetation_ade_use]]
-[width="90%",cols="2,6"]
-|===
-^|*Requirement  {counter:req-id}* |*/req/vegetation/ade/use* 
-2+|ADE element and property extensions SHALL NOT be used unless conformance with the ADE Requirements Class can be demonstrated.
-|===
+[requirement,type="general",id="req_vegetation_ade_use",obligation="requirement"]
+====
+_/req/vegetation/ade/use_
+
+ADE element and property extensions SHALL NOT be used unless conformance with the ADE Requirements Class can be demonstrated.
+====

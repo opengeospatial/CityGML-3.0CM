@@ -11,49 +11,48 @@
 ==== Classes
 
 [[PointCloud-section]]
-[cols="1a"]
+===== PointCloud
+
+[cols="1,4",frame=none,grid=none]
 |===
-|*PointCloud* 
-|[cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! A PointCloud is an unordered collection of points that is a sampling of the geometry of a space or space boundary. 
-!{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: ! <<AbstractPointCloud-section,AbstractPointCloud>> 
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «FeatureType»
-!{nbsp}{nbsp}{nbsp}{nbsp}Constraint: ! inlineOrExternalPointCloud (OCL): inv: (points->notEmpty() and mimeType->isEmpty() and pointFile->isEmpty() and pointFileSrsName->isEmpty()) xor (points->isEmpty() and mimeType->notEmpty() and pointFile->notEmpty())    
-!===
-|[cols="15,20,60",frame=none,grid=none,options="header"]
-!===
-!{set:cellbgcolor:#DDDDDD} *Role name* !*Target class and multiplicity*  !*Definition*
-!{set:cellbgcolor:#FFFFFF} points  !<<GM_MultiPoint-section,GM_MultiPoint>> [0..1] !Relates to the 3D MultiPoint geometry of the PointCloud stored inline with the city model.
-!===
-|[cols="15,20,60",frame=none,grid=none,options="header"]
-!===
-!{set:cellbgcolor:#DDDDDD} *Attribute* !*Value type and multiplicity* !*Definition*
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | A PointCloud is an unordered collection of points that is a sampling of the geometry of a space or space boundary. 
+|{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: | <<AbstractPointCloud-section,AbstractPointCloud>> 
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «FeatureType»
+|{nbsp}{nbsp}{nbsp}{nbsp}Constraint: | inlineOrExternalPointCloud (OCL): inv: (points->notEmpty() and mimeType->isEmpty() and pointFile->isEmpty() and pointFileSrsName->isEmpty()) xor (points->isEmpty() and mimeType->notEmpty() and pointFile->notEmpty())    
+|===
+
+[cols="15,20,60",frame=none,grid=none,options="header"]
+|===
+|{set:cellbgcolor:#DDDDDD} *Role name* |*Target class and multiplicity*  |*Definition*
+|{set:cellbgcolor:#FFFFFF} points  |<<GM_MultiPoint-section,GM_MultiPoint>> [0..1] |Relates to the 3D MultiPoint geometry of the PointCloud stored inline with the city model.
+|===
+
+[cols="15,20,60",frame=none,grid=none,options="header"]
+|===
+|{set:cellbgcolor:#DDDDDD} *Attribute* |*Value type and multiplicity* |*Definition*
  
-!{set:cellbgcolor:#FFFFFF} mimeType  !<<MimeTypeValue-section,MimeTypeValue>>  [0..1] !Specifies the MIME type of the external point cloud file.
+|{set:cellbgcolor:#FFFFFF} mimeType  |<<MimeTypeValue-section,MimeTypeValue>>  [0..1] |Specifies the MIME type of the external point cloud file.
  
-!{set:cellbgcolor:#FFFFFF} pointFile  !<<URI-section,URI>>  [0..1] !Specifies the URI that points to the external point cloud file.
+|{set:cellbgcolor:#FFFFFF} pointFile  |<<URI-section,URI>>  [0..1] |Specifies the URI that points to the external point cloud file.
  
-!{set:cellbgcolor:#FFFFFF} pointFileSrsName  !<<CharacterString-section,CharacterString>>  [0..1] !Indicates the coordinate reference system used by the external point cloud file.
+|{set:cellbgcolor:#FFFFFF} pointFileSrsName  |<<CharacterString-section,CharacterString>>  [0..1] |Indicates the coordinate reference system used by the external point cloud file.
  
-!{set:cellbgcolor:#FFFFFF} adeOfPointCloud  !<<ADEOfPointCloud-section,ADEOfPointCloud>>  [0..*] !Augments the PointCloud with properties defined in an ADE.
-!===
-|{set:cellbgcolor:#FFFFFF} Note: Unless otherwise specified, all attributes and role names have the stereotype «Property».
-|===   
+|{set:cellbgcolor:#FFFFFF} adeOfPointCloud  |<<ADEOfPointCloud-section,ADEOfPointCloud>>  [0..*] |Augments the PointCloud with properties defined in an ADE.
+|===
+
+Note: Unless otherwise specified, all attributes and role names have the stereotype «Property».
 
 ==== Data Types
 
 [[ADEOfPointCloud-section]]
-[cols="1a"]
-|===
-|*ADEOfPointCloud*
+===== ADEOfPointCloud
+
 [cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! ADEOfPointCloud acts as a hook to define properties within an ADE that are to be added to a PointCloud. 
-!{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: ! None 
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «DataType»
-!===
-|===   
+|===
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | ADEOfPointCloud acts as a hook to define properties within an ADE that are to be added to a PointCloud. 
+|{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: | None 
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «DataType»
+|===
 
 ==== Basic Types
 

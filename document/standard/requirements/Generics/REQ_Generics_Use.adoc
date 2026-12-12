@@ -1,6 +1,6 @@
-[[req_generics_use]]
-[width="90%",cols="2,6"]
-|===
-^|*Requirement  {counter:req-id}* |*/req/generics/use* 
-2+|Generic objects and attributes SHALL only be used if a more specific feature class or attribute is not available from the CityGML conceptual model.
-|===
+[requirement,type="general",id="req_generics_use",obligation="requirement"]
+====
+_/req/generics/use_
+
+Generic objects and attributes SHALL only be used if a more specific feature class or attribute is not available from the CityGML conceptual model.
+====

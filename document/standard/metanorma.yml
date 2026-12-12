@@ -1,0 +1,5 @@
+---
+metanorma:
+  source:
+    files:
+      - CityGML_Conceptual_Model.adoc

@@ -1,0 +1,88 @@
+[abstract]
+== Abstract
+
+This standard defines the open CityGML Conceptual Model for the storage and exchange of virtual 3D city models. The CityGML Conceptual Model is defined by a Unified Modeling Language (UML) object model. This UML model builds on the ISO Technical Committee 211 (ISO/TC211) conceptual model standards for spatial and temporal data. Building on the ISO foundation assures that the man-made features described in the city models share the same spatiotemporal universe as the surrounding countryside within which they reside.
+
+A key goal for the development of the CityGML Conceptual Model is to provide a common definition of the basic entities, attributes, and relations of a 3D city model. This is especially important with respect to the cost-effective sustainable maintenance of 3D city models, allowing the reuse of the same data in different application fields.
+
+The class models described in this standard are also available at https://github.com/opengeospatial/CityGML3-Workspace/tree/1.0/UML/CityGML
+
+[.preface]
+== Security Considerations
+
+No security considerations have been made for this Standard.
+
+[.preface]
+== Submitters
+
+All questions regarding this submission should be directed to the editors or the submitters:
+
+[%unnumbered]
+[width="100%",cols="5,10",options="header"]
+|===
+|Name |Institution
+|Emmanuel Devys |Institut national de l'information géographique et forestière (IGN), France
+|Volker Coors |HFT Stuttgart, Germany
+|Sylvester Hagler |U.S. National Geospatial-Intelligence Agency
+|Charles (Chuck) Heazel |HeazelTech LLC
+|Thomas H. Kolbe |Chair of Geoinformatics, Technical University of Munich, Germany
+|Tatjana Kutzner |Chair of Geoinformatics, Technical University of Munich, Germany
+|Claus Nagel |Virtual City Systems, Germany
+|Carsten Roensdorf |Ordnance Survey, Great Britain
+|Carl Stephen Smyth |OpenSitePlan, USA
+|===
+
+[.preface]
+== Participants in Development
+
+In addition to the Editors of the Standard, the following individuals contributed to the CityGML 3.0 development:
+
+[%unnumbered]
+[width="100%",cols="1,2",options="header"]
+|===
+|Name |Institution
+|Giorgio Agugiaro |3D Geoinformation Group, Delft University of Technology, the Netherlands
+|Christof Beil |Chair of Geoinformatics, Technical University of Munich, Germany
+|Filip Biljecki |Department of Architecture, National University of Singapore, Singapore
+|Kanishk Chaturvedi |Chair of Geoinformatics, Technical University of Munich, Germany
+|Volker Coors |HFT Stuttgart, Germany
+|Emmanuel Devys |Institut national de l'information géographique et forestière (IGN), France
+|Jürgen Ebbinghaus |AED-SICAD, Germany
+|Heinrich Geerling |Architekturbüro Geerling, Germany
+|Gilles Gesquière |LIRIS, University of Lyon, France
+|Gerhard Gröger |CPA ReDev GmbH, Germany
+|Karl-Heinz Häfele |Institute for Automation and Applied Informatics, Karlsruhe Institute of Technology, Germany
+|Nobuhiro Ishimaru |Hitachi, Ltd., Japan
+|Marc-Oliver Löwner |Institute for Geodesy and Photogrammetry, Technische Universität Braunschweig, Germany
+|Diana Moraru |Ordnance Survey, Great Britain
+|Friso Penninga |Geonovum, the Netherlands
+|Helga Tauscher |Faculty of Spatial Information, HTW Dresden - University of Applied Sciences, Germany
+|Linda van den Brink |Geonovum, the Netherlands
+|Heidi Vanparys |Danish Agency for Data Supply and Efficiency, Denmark
+|Sisi Zlatanova |Faculty of Built Environment, University of New South Wales, Australia
+|===
+
+The table only lists persons that were involved in the development of CityGML 3.0. CityGML 3.0 is based on extensive previous work that was done for CityGML 2.0. For persons involved in the previous work, please refer to the CityGML 2.0 Standard.
+
+[.preface]
+== Introduction
+
+An increasing number of cities and companies are building virtual 3D city models for different application areas like urban planning, mobile telecommunication, disaster management, 3D cadastre, tourism, vehicle and pedestrian navigation, facility management, and environmental simulations. Furthermore, in the implementation of the European Environmental Noise Directive (END, 2002/49/EC) 3D geoinformation and 3D city models play an important role.
+
+In recent years, most virtual 3D city models were defined as purely graphical or geometrical models, neglecting the semantic and topological aspects. Thus, these models could almost only be used for visualization purposes but not for thematic queries, analysis tasks, or spatial data mining. Since the limited reusability of models inhibits the broader use of 3D city models and may not justify the costs associated with maintaining city models, a more general modeling approach had to be taken in order to satisfy the information needs of the various application fields.
+
+The CityGML Conceptual Model Standard defines a common semantic information model for the representation of 3D urban objects that can be shared over different applications. The latter capability is especially important with respect to the cost-effective sustainable maintenance of 3D city models, allowing governments and companies to reap the benefits of their investment in 3D city models by being able to put the same models into play in different application fields. The targeted application areas explicitly include city planning, architectural design, tourist and leisure activities, environmental simulation, mobile telecommunication, disaster management, homeland security, real estate management, vehicle and pedestrian navigation, and training simulators.
+
+The CityGML Conceptual Model defines the classes and relations for the most relevant topographic objects in cities and regional models with respect to their geometrical, topological, semantical, and appearance properties. “City” is broadly defined to comprise not just built structures, but also elevation, vegetation, water bodies, city furniture, and more. Included are generalization hierarchies between thematic classes, aggregations, relations between objects, and spatial properties. CityGML is applicable for large areas and small regions, and can represent the terrain and 3D objects in different levels of detail simultaneously. Since both simple, single scale models without topology and few semantics as well as very complex multi-scale models with full topology and fine-grained semantical differentiations can be represented, CityGML enables the consistent representation of 3D urban objects across different geographic information systems and users.
+
+
+
+
+[.preface]
+== Acknowledgements
+The editors wish to thank the Special Interest Group 3D (SIG 3D) of the initiative Geodata Infrastructure Germany (GDI-DE) which originally started the development of CityGML, the CityGML Standards Working Group and the 3D Information Management (3DIM) Working Group of the OGC as well as all contributors of change requests and comments.
+
+[%unnumbered]
+image::images/CityGML_Logo.png[align="center"]
+
+This is the official CityGML logo. For current news on CityGML and information about ongoing projects and fields of research in the area of CityGML see http://www.citygml.org and http://www.citygmlwiki.org.

@@ -1,6 +1,6 @@
-[[req_versioning_boundaries]]
-[width="90%",cols="2,6"]
-|===
-^|*Requirement  {counter:req-id}* |*/req/versioning/boundaries* 
-2+|<<versioning-boundaries-table>> lists the surfaces that are allowed as thematic surface boundaries of the space classes defined in the Versioning module. An Implementation Specification SHALL only support the boundaries described in <<versioning-boundaries-table>>
-|===
+[requirement,type="general",id="req_versioning_boundaries",obligation="requirement"]
+====
+_/req/versioning/boundaries_
+
+<<versioning-boundaries-table>> lists the surfaces that are allowed as thematic surface boundaries of the space classes defined in the Versioning module. An Implementation Specification SHALL only support the boundaries described in <<versioning-boundaries-table>>
+====

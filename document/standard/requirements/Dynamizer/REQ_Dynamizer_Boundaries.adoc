@@ -1,6 +1,6 @@
-[[req_dynamizer_boundaries]]
-[width="90%",cols="2,6"]
-|===
-^|*Requirement  {counter:req-id}* |*/req/dynamizer/boundaries* 
-2+|<<dynamizer-boundaries-table>> lists the surfaces that are allowed as thematic surface boundaries of the space classes defined in the Dynamizer module. An Implementation Specification SHALL only support the boundaries described in <<dynamizer-boundaries-table>>
-|===
+[requirement,type="general",id="req_dynamizer_boundaries",obligation="requirement"]
+====
+_/req/dynamizer/boundaries_
+
+<<dynamizer-boundaries-table>> lists the surfaces that are allowed as thematic surface boundaries of the space classes defined in the Dynamizer module. An Implementation Specification SHALL only support the boundaries described in <<dynamizer-boundaries-table>>
+====

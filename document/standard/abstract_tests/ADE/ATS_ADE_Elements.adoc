@@ -1,17 +1,23 @@
-[[ats_ade_elements]]
-[width="90%",cols="2,6a"]
-|===
-^|*Abstract Test {counter:ats-id}* |*/ats/ade/elements* 
-^|Test Purpose |To validate that Application Domain Extension s (ADE) to the CityGML Conceptual Model are implemented correctly.
-^|Requirement |<<req_ade_elements,/req/ade/elements>>
-^|Test Method |Manual Inspection
-2+|For each new UML class defined by an ADE:
-^|A |Validate that every Feature Type class in an ADE is derived either directly or indirectly from the CityGML root Feature Type _core:AbstractFeature_ or a subclass thereof.
-^|B |Validate that every UML class in an ADE which represents a top-level Feature Type is assigned the _&#171;TopLevelFeatureType&#187;_ stereotype.
-^|C |Validate that every UML class in an ADE which represents spaces or space boundaries is derived either directly or indirectly from _core:AbstractSpace_ or _core:AbstractSpaceBoundary_ respectively.
-^|D |Validate that any new or additional spatial properties defined by an ADE:
+[abstract_test,id="ats_ade_elements",obligation="requirement"]
+====
+_/ats/ade/elements_
 
-. belongs to a predefined LOD, 
+test-purpose:: To validate that Application Domain Extension s (ADE) to the CityGML Conceptual Model are implemented correctly.
+
+requirement:: <<req_ade_elements>>
+
+test-method:: Manual Inspection
+
+description::
+For each new UML class defined by an ADE:
++
+. Validate that every Feature Type class in an ADE is derived either directly or indirectly from the CityGML root Feature Type _core:AbstractFeature_ or a subclass thereof.
+. Validate that every UML class in an ADE which represents a top-level Feature Type is assigned the _&#171;TopLevelFeatureType&#187;_ stereotype.
+. Validate that every UML class in an ADE which represents spaces or space boundaries is derived either directly or indirectly from _core:AbstractSpace_ or _core:AbstractSpaceBoundary_ respectively.
+. Validate that any new or additional spatial properties defined by an ADE:
++
+--
+. belongs to a predefined LOD,
 . has a property name which starts with the prefix “lod__X__”, where _X_ is an integer value indicating the target LOD.
-|===
-
+--
+====

@@ -11,327 +11,320 @@
 ==== Classes
 
 [[GenericLogicalSpace-section]]
-[cols="1a"]
+===== GenericLogicalSpace
+
+[cols="1,4",frame=none,grid=none]
 |===
-|*GenericLogicalSpace*
-|[cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! A GenericLogicalSpace is a space that is not represented by any explicitly modeled AbstractLogicalSpace subclass within CityGML.
-!{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: ! <<AbstractLogicalSpace-section,AbstractLogicalSpace>>
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «TopLevelFeatureType»
-!===
-|[cols="15,20,60",frame=none,grid=none,options="header"]
-!===
-!{set:cellbgcolor:#DDDDDD} *Attribute* !*Value type and multiplicity* !*Definition*
-
-!{set:cellbgcolor:#FFFFFF} class  !<<GenericLogicalSpaceClassValue-section,GenericLogicalSpaceClassValue>>  [0..1] !Indicates the specific type of the GenericLogicalSpace.
-
-!{set:cellbgcolor:#FFFFFF} function  !<<GenericLogicalSpaceFunctionValue-section,GenericLogicalSpaceFunctionValue>>  [0..*] !Specifies the intended purposes of the GenericLogicalSpace.
-
-!{set:cellbgcolor:#FFFFFF} usage  !<<GenericLogicalSpaceUsageValue-section,GenericLogicalSpaceUsageValue>>  [0..*] !Specifies the actual uses of the GenericLogicalSpace.
-
-!{set:cellbgcolor:#FFFFFF} adeOfGenericLogicalSpace  !<<ADEOfGenericLogicalSpace-section,ADEOfGenericLogicalSpace>>  [0..*] !Augments the GenericLogicalSpace with properties defined in an ADE.
-!===
-|{set:cellbgcolor:#FFFFFF} Note: Unless otherwise specified, all attributes and role names have the stereotype «Property».
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | A GenericLogicalSpace is a space that is not represented by any explicitly modeled AbstractLogicalSpace subclass within CityGML.
+|{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: | <<AbstractLogicalSpace-section,AbstractLogicalSpace>>
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «TopLevelFeatureType»
 |===
+
+[cols="15,20,60",frame=none,grid=none,options="header"]
+|===
+|{set:cellbgcolor:#DDDDDD} *Attribute* |*Value type and multiplicity* |*Definition*
+
+|{set:cellbgcolor:#FFFFFF} class  |<<GenericLogicalSpaceClassValue-section,GenericLogicalSpaceClassValue>>  [0..1] |Indicates the specific type of the GenericLogicalSpace.
+
+|{set:cellbgcolor:#FFFFFF} function  |<<GenericLogicalSpaceFunctionValue-section,GenericLogicalSpaceFunctionValue>>  [0..*] |Specifies the intended purposes of the GenericLogicalSpace.
+
+|{set:cellbgcolor:#FFFFFF} usage  |<<GenericLogicalSpaceUsageValue-section,GenericLogicalSpaceUsageValue>>  [0..*] |Specifies the actual uses of the GenericLogicalSpace.
+
+|{set:cellbgcolor:#FFFFFF} adeOfGenericLogicalSpace  |<<ADEOfGenericLogicalSpace-section,ADEOfGenericLogicalSpace>>  [0..*] |Augments the GenericLogicalSpace with properties defined in an ADE.
+|===
+
+Note: Unless otherwise specified, all attributes and role names have the stereotype «Property».
 
 [[GenericOccupiedSpace-section]]
-[cols="1a"]
+===== GenericOccupiedSpace
+
+[cols="1,4",frame=none,grid=none]
 |===
-|*GenericOccupiedSpace*
-|[cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! A GenericOccupiedSpace is a space that is not represented by any explicitly modeled AbstractOccupiedSpace subclass within CityGML.
-!{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: ! <<AbstractOccupiedSpace-section,AbstractOccupiedSpace>>
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «TopLevelFeatureType»
-!===
-|[cols="15,20,60",frame=none,grid=none,options="header"]
-!===
-!{set:cellbgcolor:#DDDDDD} *Attribute* !*Value type and multiplicity* !*Definition*
-
-!{set:cellbgcolor:#FFFFFF} class  !<<GenericOccupiedSpaceClassValue-section,GenericOccupiedSpaceClassValue>>  [0..1] !Indicates the specific type of the GenericOccupiedSpace.
-
-!{set:cellbgcolor:#FFFFFF} function  !<<GenericOccupiedSpaceFunctionValue-section,GenericOccupiedSpaceFunctionValue>>  [0..*] !Specifies the intended purposes of the GenericOccupiedSpace.
-
-!{set:cellbgcolor:#FFFFFF} usage  !<<GenericOccupiedSpaceUsageValue-section,GenericOccupiedSpaceUsageValue>>  [0..*] !Specifies the actual uses of the GenericOccupiedSpace.
-
-!{set:cellbgcolor:#FFFFFF} adeOfGenericOccupiedSpace  !<<ADEOfGenericOccupiedSpace-section,ADEOfGenericOccupiedSpace>>  [0..*] !Augments the GenericOccupiedSpace with properties defined in an ADE.
-!===
-|{set:cellbgcolor:#FFFFFF} Note: Unless otherwise specified, all attributes and role names have the stereotype «Property».
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | A GenericOccupiedSpace is a space that is not represented by any explicitly modeled AbstractOccupiedSpace subclass within CityGML.
+|{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: | <<AbstractOccupiedSpace-section,AbstractOccupiedSpace>>
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «TopLevelFeatureType»
 |===
+
+[cols="15,20,60",frame=none,grid=none,options="header"]
+|===
+|{set:cellbgcolor:#DDDDDD} *Attribute* |*Value type and multiplicity* |*Definition*
+
+|{set:cellbgcolor:#FFFFFF} class  |<<GenericOccupiedSpaceClassValue-section,GenericOccupiedSpaceClassValue>>  [0..1] |Indicates the specific type of the GenericOccupiedSpace.
+
+|{set:cellbgcolor:#FFFFFF} function  |<<GenericOccupiedSpaceFunctionValue-section,GenericOccupiedSpaceFunctionValue>>  [0..*] |Specifies the intended purposes of the GenericOccupiedSpace.
+
+|{set:cellbgcolor:#FFFFFF} usage  |<<GenericOccupiedSpaceUsageValue-section,GenericOccupiedSpaceUsageValue>>  [0..*] |Specifies the actual uses of the GenericOccupiedSpace.
+
+|{set:cellbgcolor:#FFFFFF} adeOfGenericOccupiedSpace  |<<ADEOfGenericOccupiedSpace-section,ADEOfGenericOccupiedSpace>>  [0..*] |Augments the GenericOccupiedSpace with properties defined in an ADE.
+|===
+
+Note: Unless otherwise specified, all attributes and role names have the stereotype «Property».
 
 [[GenericThematicSurface-section]]
-[cols="1a"]
+===== GenericThematicSurface
+
+[cols="1,4",frame=none,grid=none]
 |===
-|*GenericThematicSurface*
-|[cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! A GenericThematicSurface is a surface that is not represented by any explicitly modeled AbstractThematicSurface subclass within CityGML.
-!{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: ! <<AbstractThematicSurface-section,AbstractThematicSurface>>
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «TopLevelFeatureType»
-!===
-|[cols="15,20,60",frame=none,grid=none,options="header"]
-!===
-!{set:cellbgcolor:#DDDDDD} *Attribute* !*Value type and multiplicity* !*Definition*
-
-!{set:cellbgcolor:#FFFFFF} class  !<<GenericThematicSurfaceClassValue-section,GenericThematicSurfaceClassValue>>  [0..1] !Indicates the specific type of the GenericThematicSurface.
-
-!{set:cellbgcolor:#FFFFFF} function  !<<GenericThematicSurfaceFunctionValue-section,GenericThematicSurfaceFunctionValue>>  [0..*] !Specifies the intended purposes of the GenericThematicSurface.
-
-!{set:cellbgcolor:#FFFFFF} usage  !<<GenericThematicSurfaceUsageValue-section,GenericThematicSurfaceUsageValue>>  [0..*] !Specifies the actual uses of the GenericThematicSurface.
-
-!{set:cellbgcolor:#FFFFFF} adeOfGenericThematicSurface  !<<ADEOfGenericThematicSurface-section,ADEOfGenericThematicSurface>>  [0..*] !Augments the GenericThematicSurface with properties defined in an ADE.
-!===
-|{set:cellbgcolor:#FFFFFF} Note: Unless otherwise specified, all attributes and role names have the stereotype «Property».
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | A GenericThematicSurface is a surface that is not represented by any explicitly modeled AbstractThematicSurface subclass within CityGML.
+|{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: | <<AbstractThematicSurface-section,AbstractThematicSurface>>
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «TopLevelFeatureType»
 |===
+
+[cols="15,20,60",frame=none,grid=none,options="header"]
+|===
+|{set:cellbgcolor:#DDDDDD} *Attribute* |*Value type and multiplicity* |*Definition*
+
+|{set:cellbgcolor:#FFFFFF} class  |<<GenericThematicSurfaceClassValue-section,GenericThematicSurfaceClassValue>>  [0..1] |Indicates the specific type of the GenericThematicSurface.
+
+|{set:cellbgcolor:#FFFFFF} function  |<<GenericThematicSurfaceFunctionValue-section,GenericThematicSurfaceFunctionValue>>  [0..*] |Specifies the intended purposes of the GenericThematicSurface.
+
+|{set:cellbgcolor:#FFFFFF} usage  |<<GenericThematicSurfaceUsageValue-section,GenericThematicSurfaceUsageValue>>  [0..*] |Specifies the actual uses of the GenericThematicSurface.
+
+|{set:cellbgcolor:#FFFFFF} adeOfGenericThematicSurface  |<<ADEOfGenericThematicSurface-section,ADEOfGenericThematicSurface>>  [0..*] |Augments the GenericThematicSurface with properties defined in an ADE.
+|===
+
+Note: Unless otherwise specified, all attributes and role names have the stereotype «Property».
 
 [[GenericUnoccupiedSpace-section]]
-[cols="1a"]
+===== GenericUnoccupiedSpace
+
+[cols="1,4",frame=none,grid=none]
 |===
-|*GenericUnoccupiedSpace*
-|[cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! A GenericUnoccupiedSpace is a space that is not represented by any explicitly modeled AbstractUnoccupiedSpace subclass within CityGML. 
-!{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: ! <<AbstractUnoccupiedSpace-section,AbstractUnoccupiedSpace>>
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «TopLevelFeatureType»
-!===
-|[cols="15,20,60",frame=none,grid=none,options="header"]
-!===
-!{set:cellbgcolor:#DDDDDD} *Attribute* !*Value type and multiplicity* !*Definition*
-
-!{set:cellbgcolor:#FFFFFF} class  !<<GenericUnoccupiedSpaceClassValue-section,GenericUnoccupiedSpaceClassValue>>  [0..1] !Indicates the specific type of the GenericUnoccupiedSpace.
-
-!{set:cellbgcolor:#FFFFFF} function  !<<GenericUnoccupiedSpaceFunctionValue-section,GenericUnoccupiedSpaceFunctionValue>>  [0..*] !Specifies the intended purposes of the GenericUnoccupiedSpace.
-
-!{set:cellbgcolor:#FFFFFF} usage  !<<GenericUnoccupiedSpaceUsageValue-section,GenericUnoccupiedSpaceUsageValue>>  [0..*] !Specifies the actual uses of the GenericUnoccupiedSpace.
-
-!{set:cellbgcolor:#FFFFFF} adeOfGenericUnoccupiedSpace  !<<ADEOfGenericUnoccupiedSpace-section,ADEOfGenericUnoccupiedSpace>>  [0..*] !Augments the GenericUnoccupiedSpace with properties defined in an ADE.
-!===
-|{set:cellbgcolor:#FFFFFF} Note: Unless otherwise specified, all attributes and role names have the stereotype «Property».
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | A GenericUnoccupiedSpace is a space that is not represented by any explicitly modeled AbstractUnoccupiedSpace subclass within CityGML. 
+|{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: | <<AbstractUnoccupiedSpace-section,AbstractUnoccupiedSpace>>
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «TopLevelFeatureType»
 |===
+
+[cols="15,20,60",frame=none,grid=none,options="header"]
+|===
+|{set:cellbgcolor:#DDDDDD} *Attribute* |*Value type and multiplicity* |*Definition*
+
+|{set:cellbgcolor:#FFFFFF} class  |<<GenericUnoccupiedSpaceClassValue-section,GenericUnoccupiedSpaceClassValue>>  [0..1] |Indicates the specific type of the GenericUnoccupiedSpace.
+
+|{set:cellbgcolor:#FFFFFF} function  |<<GenericUnoccupiedSpaceFunctionValue-section,GenericUnoccupiedSpaceFunctionValue>>  [0..*] |Specifies the intended purposes of the GenericUnoccupiedSpace.
+
+|{set:cellbgcolor:#FFFFFF} usage  |<<GenericUnoccupiedSpaceUsageValue-section,GenericUnoccupiedSpaceUsageValue>>  [0..*] |Specifies the actual uses of the GenericUnoccupiedSpace.
+
+|{set:cellbgcolor:#FFFFFF} adeOfGenericUnoccupiedSpace  |<<ADEOfGenericUnoccupiedSpace-section,ADEOfGenericUnoccupiedSpace>>  [0..*] |Augments the GenericUnoccupiedSpace with properties defined in an ADE.
+|===
+
+Note: Unless otherwise specified, all attributes and role names have the stereotype «Property».
 
 ==== Data Types
 
 [[ADEOfGenericLogicalSpace-section]]
-[cols="1a"]
-|===
-|*ADEOfGenericLogicalSpace*
+===== ADEOfGenericLogicalSpace
+
 [cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! ADEOfGenericLogicalSpace acts as a hook to define properties within an ADE that are to be added to a GenericLogicalSpace.
-!{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: ! None
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «DataType»
-!===
+|===
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | ADEOfGenericLogicalSpace acts as a hook to define properties within an ADE that are to be added to a GenericLogicalSpace.
+|{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: | None
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «DataType»
 |===
 
 [[ADEOfGenericOccupiedSpace-section]]
-[cols="1a"]
-|===
-|*ADEOfGenericOccupiedSpace*
+===== ADEOfGenericOccupiedSpace
+
 [cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! ADEOfGenericOccupiedSpace acts as a hook to define properties within an ADE that are to be added to a GenericOccupiedSpace.
-!{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: ! None
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «DataType»
-!===
+|===
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | ADEOfGenericOccupiedSpace acts as a hook to define properties within an ADE that are to be added to a GenericOccupiedSpace.
+|{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: | None
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «DataType»
 |===
 
 [[ADEOfGenericThematicSurface-section]]
-[cols="1a"]
-|===
-|*ADEOfGenericThematicSurface*
+===== ADEOfGenericThematicSurface
+
 [cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! ADEOfGenericThematicSurface acts as a hook to define properties within an ADE that are to be added to a GenericThematicSurface.
-!{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: ! None
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «DataType»
-!===
+|===
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | ADEOfGenericThematicSurface acts as a hook to define properties within an ADE that are to be added to a GenericThematicSurface.
+|{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: | None
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «DataType»
 |===
 
 [[ADEOfGenericUnoccupiedSpace-section]]
-[cols="1a"]
-|===
-|*ADEOfGenericUnoccupiedSpace*
+===== ADEOfGenericUnoccupiedSpace
+
 [cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! ADEOfGenericUnoccupiedSpace acts as a hook to define properties within an ADE that are to be added to a GenericUnoccupiedSpace.
-!{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: ! None
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «DataType»
-!===
+|===
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | ADEOfGenericUnoccupiedSpace acts as a hook to define properties within an ADE that are to be added to a GenericUnoccupiedSpace.
+|{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: | None
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «DataType»
 |===
 
 [[CodeAttribute-section]]
-[cols="1a"]
-|===
-|*CodeAttribute*
+===== CodeAttribute
+
 [cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! CodeAttribute is a data type used to define generic attributes of type "Code".
-!{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: ! <<AbstractGenericAttribute-section,AbstractGenericAttribute>>
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «DataType»
-!===
-|[cols="15,20,60",frame=none,grid=none,options="header"]
-!===
-!{set:cellbgcolor:#DDDDDD} *Attribute* !*Value type and multiplicity* !*Definition*
-
-!{set:cellbgcolor:#FFFFFF} name  !<<CharacterString-section,CharacterString>> [1..1] !Specifies the name of the CodeAttribute.
-
-!{set:cellbgcolor:#FFFFFF} value  !<<Code-section,Code>> [1..1] !Specifies the "Code" value.
-!===
-|{set:cellbgcolor:#FFFFFF} Note: Unless otherwise specified, all attributes and role names have the stereotype «Property».
 |===
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | CodeAttribute is a data type used to define generic attributes of type "Code".
+|{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: | <<AbstractGenericAttribute-section,AbstractGenericAttribute>>
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «DataType»
+|===
+
+[cols="15,20,60",frame=none,grid=none,options="header"]
+|===
+|{set:cellbgcolor:#DDDDDD} *Attribute* |*Value type and multiplicity* |*Definition*
+
+|{set:cellbgcolor:#FFFFFF} name  |<<CharacterString-section,CharacterString>> [1..1] |Specifies the name of the CodeAttribute.
+
+|{set:cellbgcolor:#FFFFFF} value  |<<Code-section,Code>> [1..1] |Specifies the "Code" value.
+|===
+
+Note: Unless otherwise specified, all attributes and role names have the stereotype «Property».
 
 [[DateAttribute-section]]
-[cols="1a"]
-|===
-|*DateAttribute*
+===== DateAttribute
+
 [cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! DateAttribute is a data type used to define generic attributes of type "Date".
-!{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: ! <<AbstractGenericAttribute-section,AbstractGenericAttribute>>
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «DataType»
-!===
-|[cols="15,20,60",frame=none,grid=none,options="header"]
-!===
-!{set:cellbgcolor:#DDDDDD} *Attribute* !*Value type and multiplicity* !*Definition*
-
-!{set:cellbgcolor:#FFFFFF} name  !<<CharacterString-section,CharacterString>> [1..1] !Specifies the name of the DateAttribute.
-
-!{set:cellbgcolor:#FFFFFF} value  !<<Date-section,Date>> [1..1] !Specifies the "Date" value.
-!===
-|{set:cellbgcolor:#FFFFFF} Note: Unless otherwise specified, all attributes and role names have the stereotype «Property».
 |===
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | DateAttribute is a data type used to define generic attributes of type "Date".
+|{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: | <<AbstractGenericAttribute-section,AbstractGenericAttribute>>
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «DataType»
+|===
+
+[cols="15,20,60",frame=none,grid=none,options="header"]
+|===
+|{set:cellbgcolor:#DDDDDD} *Attribute* |*Value type and multiplicity* |*Definition*
+
+|{set:cellbgcolor:#FFFFFF} name  |<<CharacterString-section,CharacterString>> [1..1] |Specifies the name of the DateAttribute.
+
+|{set:cellbgcolor:#FFFFFF} value  |<<Date-section,Date>> [1..1] |Specifies the "Date" value.
+|===
+
+Note: Unless otherwise specified, all attributes and role names have the stereotype «Property».
 
 [[DoubleAttribute-section]]
-[cols="1a"]
-|===
-|*DoubleAttribute*
+===== DoubleAttribute
+
 [cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! DoubleAttribute is a data type used to define generic attributes of type "Double".
-!{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: ! <<AbstractGenericAttribute-section,AbstractGenericAttribute>>
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «DataType»
-!===
-|[cols="15,20,60",frame=none,grid=none,options="header"]
-!===
-!{set:cellbgcolor:#DDDDDD} *Attribute* !*Value type and multiplicity* !*Definition*
-
-!{set:cellbgcolor:#FFFFFF} name  !<<CharacterString-section,CharacterString>> [1..1] !Specifies the name of the DoubleAttribute.
-
-!{set:cellbgcolor:#FFFFFF} value  !<<Real-section,Real>> [1..1] !Specifies the "Double" value.
-!===
-|{set:cellbgcolor:#FFFFFF} Note: Unless otherwise specified, all attributes and role names have the stereotype «Property».
 |===
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | DoubleAttribute is a data type used to define generic attributes of type "Double".
+|{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: | <<AbstractGenericAttribute-section,AbstractGenericAttribute>>
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «DataType»
+|===
+
+[cols="15,20,60",frame=none,grid=none,options="header"]
+|===
+|{set:cellbgcolor:#DDDDDD} *Attribute* |*Value type and multiplicity* |*Definition*
+
+|{set:cellbgcolor:#FFFFFF} name  |<<CharacterString-section,CharacterString>> [1..1] |Specifies the name of the DoubleAttribute.
+
+|{set:cellbgcolor:#FFFFFF} value  |<<Real-section,Real>> [1..1] |Specifies the "Double" value.
+|===
+
+Note: Unless otherwise specified, all attributes and role names have the stereotype «Property».
 
 [[GenericAttributeSet-section]]
-[cols="1a"]
-|===
-|*GenericAttributeSet*
+===== GenericAttributeSet
+
 [cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! A GenericAttributeSet is a named collection of generic attributes.
-!{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: ! <<AbstractGenericAttribute-section,AbstractGenericAttribute>>
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «DataType»
-!===
-|[cols="15,20,60",frame=none,grid=none,options="header"]
-!===
-!{set:cellbgcolor:#DDDDDD} *Role name* !*Target class and multiplicity*  !*Definition*
-!{set:cellbgcolor:#FFFFFF} genericAttribute  !<<AbstractGenericAttribute-section,AbstractGenericAttribute>> [1..*] !Relates to the generic attributes that are part of the GenericAttributeSet.
-!===
-|[cols="15,20,60",frame=none,grid=none,options="header"]
-!===
-!{set:cellbgcolor:#DDDDDD} *Attribute* !*Value type and multiplicity* !*Definition*
-
-!{set:cellbgcolor:#FFFFFF} name  !<<CharacterString-section,CharacterString>> [1..1] !Specifies the name of the GenericAttributeSet.
-
-!{set:cellbgcolor:#FFFFFF} codeSpace  !<<URI-section,URI>>  [0..1] !Associates the GenericAttributeSet with an authority that maintains the collection of generic attributes.
-!===
-|{set:cellbgcolor:#FFFFFF} Note: Unless otherwise specified, all attributes and role names have the stereotype «Property».
 |===
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | A GenericAttributeSet is a named collection of generic attributes.
+|{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: | <<AbstractGenericAttribute-section,AbstractGenericAttribute>>
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «DataType»
+|===
+
+[cols="15,20,60",frame=none,grid=none,options="header"]
+|===
+|{set:cellbgcolor:#DDDDDD} *Role name* |*Target class and multiplicity*  |*Definition*
+|{set:cellbgcolor:#FFFFFF} genericAttribute  |<<AbstractGenericAttribute-section,AbstractGenericAttribute>> [1..*] |Relates to the generic attributes that are part of the GenericAttributeSet.
+|===
+
+[cols="15,20,60",frame=none,grid=none,options="header"]
+|===
+|{set:cellbgcolor:#DDDDDD} *Attribute* |*Value type and multiplicity* |*Definition*
+
+|{set:cellbgcolor:#FFFFFF} name  |<<CharacterString-section,CharacterString>> [1..1] |Specifies the name of the GenericAttributeSet.
+
+|{set:cellbgcolor:#FFFFFF} codeSpace  |<<URI-section,URI>>  [0..1] |Associates the GenericAttributeSet with an authority that maintains the collection of generic attributes.
+|===
+
+Note: Unless otherwise specified, all attributes and role names have the stereotype «Property».
 
 [[IntAttribute-section]]
-[cols="1a"]
-|===
-|*IntAttribute*
+===== IntAttribute
+
 [cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! IntAttribute is a data type used to define generic attributes of type "Integer".
-!{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: ! <<AbstractGenericAttribute-section,AbstractGenericAttribute>>
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «DataType»
-!===
-|[cols="15,20,60",frame=none,grid=none,options="header"]
-!===
-!{set:cellbgcolor:#DDDDDD} *Attribute* !*Value type and multiplicity* !*Definition*
-
-!{set:cellbgcolor:#FFFFFF} name  !<<CharacterString-section,CharacterString>> [1..1] !Specifies the name of the IntAttribute.
-
-!{set:cellbgcolor:#FFFFFF} value  !<<Integer-section,Integer>> [1..1] !Specifies the "Integer" value.
-!===
-|{set:cellbgcolor:#FFFFFF} Note: Unless otherwise specified, all attributes and role names have the stereotype «Property».
 |===
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | IntAttribute is a data type used to define generic attributes of type "Integer".
+|{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: | <<AbstractGenericAttribute-section,AbstractGenericAttribute>>
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «DataType»
+|===
+
+[cols="15,20,60",frame=none,grid=none,options="header"]
+|===
+|{set:cellbgcolor:#DDDDDD} *Attribute* |*Value type and multiplicity* |*Definition*
+
+|{set:cellbgcolor:#FFFFFF} name  |<<CharacterString-section,CharacterString>> [1..1] |Specifies the name of the IntAttribute.
+
+|{set:cellbgcolor:#FFFFFF} value  |<<Integer-section,Integer>> [1..1] |Specifies the "Integer" value.
+|===
+
+Note: Unless otherwise specified, all attributes and role names have the stereotype «Property».
 
 [[MeasureAttribute-section]]
-[cols="1a"]
-|===
-|*MeasureAttribute*
+===== MeasureAttribute
+
 [cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! MeasureAttribute is a data type used to define generic attributes of type "Measure".
-!{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: ! <<AbstractGenericAttribute-section,AbstractGenericAttribute>>
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «DataType»
-!===
-|[cols="15,20,60",frame=none,grid=none,options="header"]
-!===
-!{set:cellbgcolor:#DDDDDD} *Attribute* !*Value type and multiplicity* !*Definition*
-
-!{set:cellbgcolor:#FFFFFF} name  !<<CharacterString-section,CharacterString>> [1..1] !Specifies the name of the MeasureAttribute.
-
-!{set:cellbgcolor:#FFFFFF} value  !<<Measure-section,Measure>> [1..1] !Specifies the value of the MeasureAttribute. The value is of type "Measure", which can additionally provide the units of measure. [cf. ISO 19103]
-!===
-|{set:cellbgcolor:#FFFFFF} Note: Unless otherwise specified, all attributes and role names have the stereotype «Property».
 |===
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | MeasureAttribute is a data type used to define generic attributes of type "Measure".
+|{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: | <<AbstractGenericAttribute-section,AbstractGenericAttribute>>
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «DataType»
+|===
+
+[cols="15,20,60",frame=none,grid=none,options="header"]
+|===
+|{set:cellbgcolor:#DDDDDD} *Attribute* |*Value type and multiplicity* |*Definition*
+
+|{set:cellbgcolor:#FFFFFF} name  |<<CharacterString-section,CharacterString>> [1..1] |Specifies the name of the MeasureAttribute.
+
+|{set:cellbgcolor:#FFFFFF} value  |<<Measure-section,Measure>> [1..1] |Specifies the value of the MeasureAttribute. The value is of type "Measure", which can additionally provide the units of measure. [cf. ISO 19103]
+|===
+
+Note: Unless otherwise specified, all attributes and role names have the stereotype «Property».
 
 [[StringAttribute-section]]
-[cols="1a"]
-|===
-|*StringAttribute*
+===== StringAttribute
+
 [cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! StringAttribute is a data type used to define generic attributes of type "String".
-!{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: ! <<AbstractGenericAttribute-section,AbstractGenericAttribute>>
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «DataType»
-!===
-|[cols="15,20,60",frame=none,grid=none,options="header"]
-!===
-!{set:cellbgcolor:#DDDDDD} *Attribute* !*Value type and multiplicity* !*Definition*
-
-!{set:cellbgcolor:#FFFFFF} name  !<<CharacterString-section,CharacterString>> [1..1] !Specifies the name of the StringAttribute.
-
-!{set:cellbgcolor:#FFFFFF} value  !<<CharacterString-section,CharacterString>> [1..1] !Specifies the "String" value.
-!===
-|{set:cellbgcolor:#FFFFFF} Note: Unless otherwise specified, all attributes and role names have the stereotype «Property».
 |===
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | StringAttribute is a data type used to define generic attributes of type "String".
+|{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: | <<AbstractGenericAttribute-section,AbstractGenericAttribute>>
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «DataType»
+|===
+
+[cols="15,20,60",frame=none,grid=none,options="header"]
+|===
+|{set:cellbgcolor:#DDDDDD} *Attribute* |*Value type and multiplicity* |*Definition*
+
+|{set:cellbgcolor:#FFFFFF} name  |<<CharacterString-section,CharacterString>> [1..1] |Specifies the name of the StringAttribute.
+
+|{set:cellbgcolor:#FFFFFF} value  |<<CharacterString-section,CharacterString>> [1..1] |Specifies the "String" value.
+|===
+
+Note: Unless otherwise specified, all attributes and role names have the stereotype «Property».
 
 [[UriAttribute-section]]
-[cols="1a"]
-|===
-|*UriAttribute*
+===== UriAttribute
+
 [cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! UriAttribute is a data type used to define generic attributes of type "URI".
-!{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: ! <<AbstractGenericAttribute-section,AbstractGenericAttribute>>
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «DataType»
-!===
-|[cols="15,20,60",frame=none,grid=none,options="header"]
-!===
-!{set:cellbgcolor:#DDDDDD} *Attribute* !*Value type and multiplicity* !*Definition*
-
-!{set:cellbgcolor:#FFFFFF} name  !<<CharacterString-section,CharacterString>> [1..1] !Specifies the name of the UriAttribute.
-
-!{set:cellbgcolor:#FFFFFF} value  !<<URI-section,URI>> [1..1] !Specifies the "URI" value.
-!===
-|{set:cellbgcolor:#FFFFFF} Note: Unless otherwise specified, all attributes and role names have the stereotype «Property».
 |===
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | UriAttribute is a data type used to define generic attributes of type "URI".
+|{nbsp}{nbsp}{nbsp}{nbsp}Subclass of: | <<AbstractGenericAttribute-section,AbstractGenericAttribute>>
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «DataType»
+|===
+
+[cols="15,20,60",frame=none,grid=none,options="header"]
+|===
+|{set:cellbgcolor:#DDDDDD} *Attribute* |*Value type and multiplicity* |*Definition*
+
+|{set:cellbgcolor:#FFFFFF} name  |<<CharacterString-section,CharacterString>> [1..1] |Specifies the name of the UriAttribute.
+
+|{set:cellbgcolor:#FFFFFF} value  |<<URI-section,URI>> [1..1] |Specifies the "URI" value.
+|===
+
+Note: Unless otherwise specified, all attributes and role names have the stereotype «Property».
 
 ==== Basic Types
 
@@ -344,135 +337,111 @@ none
 ==== Code Lists
 
 [[GenericLogicalSpaceClassValue-section]]
-[cols="1a"]
+===== GenericLogicalSpaceClassValue
+
+[cols="1,4",frame=none,grid=none]
 |===
-|*GenericLogicalSpaceClassValue*
-|[cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! GenericLogicalSpaceClassValue is a code list used to further classify a GenericLogicalSpace.
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «CodeList»
-!===
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | GenericLogicalSpaceClassValue is a code list used to further classify a GenericLogicalSpace.
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «CodeList»
 |===
 
 [[GenericLogicalSpaceFunctionValue-section]]
-[cols="1a"]
+===== GenericLogicalSpaceFunctionValue
+
+[cols="1,4",frame=none,grid=none]
 |===
-|*GenericLogicalSpaceFunctionValue*
-|[cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! GenericLogicalSpaceFunctionValue is a code list that enumerates the different purposes of a GenericLogicalSpace.
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «CodeList»
-!===
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | GenericLogicalSpaceFunctionValue is a code list that enumerates the different purposes of a GenericLogicalSpace.
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «CodeList»
 |===
 
 [[GenericLogicalSpaceUsageValue-section]]
-[cols="1a"]
+===== GenericLogicalSpaceUsageValue
+
+[cols="1,4",frame=none,grid=none]
 |===
-|*GenericLogicalSpaceUsageValue*
-|[cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! GenericLogicalSpaceUsageValue is a code list that enumerates the different uses of a GenericLogicalSpace.
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «CodeList»
-!===
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | GenericLogicalSpaceUsageValue is a code list that enumerates the different uses of a GenericLogicalSpace.
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «CodeList»
 |===
 
 [[GenericOccupiedSpaceClassValue-section]]
-[cols="1a"]
+===== GenericOccupiedSpaceClassValue
+
+[cols="1,4",frame=none,grid=none]
 |===
-|*GenericOccupiedSpaceClassValue*
-|[cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! GenericOccupiedSpaceClassValue is a code list used to further classify a GenericOccupiedSpace.
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «CodeList»
-!===
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | GenericOccupiedSpaceClassValue is a code list used to further classify a GenericOccupiedSpace.
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «CodeList»
 |===
 
 [[GenericOccupiedSpaceFunctionValue-section]]
-[cols="1a"]
+===== GenericOccupiedSpaceFunctionValue
+
+[cols="1,4",frame=none,grid=none]
 |===
-|*GenericOccupiedSpaceFunctionValue*
-|[cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! GenericOccupiedSpaceFunctionValue is a code list that enumerates the different purposes of a GenericOccupiedSpace.
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «CodeList»
-!===
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | GenericOccupiedSpaceFunctionValue is a code list that enumerates the different purposes of a GenericOccupiedSpace.
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «CodeList»
 |===
 
 [[GenericOccupiedSpaceUsageValue-section]]
-[cols="1a"]
+===== GenericOccupiedSpaceUsageValue
+
+[cols="1,4",frame=none,grid=none]
 |===
-|*GenericOccupiedSpaceUsageValue*
-|[cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! GenericOccupiedSpaceUsageValue is a code list that enumerates the different uses of a GenericOccupiedSpace.
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «CodeList»
-!===
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | GenericOccupiedSpaceUsageValue is a code list that enumerates the different uses of a GenericOccupiedSpace.
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «CodeList»
 |===
 
 [[GenericThematicSurfaceClassValue-section]]
-[cols="1a"]
+===== GenericThematicSurfaceClassValue
+
+[cols="1,4",frame=none,grid=none]
 |===
-|*GenericThematicSurfaceClassValue*
-|[cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! GenericThematicSurfaceClassValue is a code list used to further classify a GenericThematicSurface.
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «CodeList»
-!===
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | GenericThematicSurfaceClassValue is a code list used to further classify a GenericThematicSurface.
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «CodeList»
 |===
 
 [[GenericThematicSurfaceFunctionValue-section]]
-[cols="1a"]
+===== GenericThematicSurfaceFunctionValue
+
+[cols="1,4",frame=none,grid=none]
 |===
-|*GenericThematicSurfaceFunctionValue*
-|[cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! GenericThematicSurfaceFunctionValue is a code list that enumerates the different purposes of a GenericThematicSurface.
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «CodeList»
-!===
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | GenericThematicSurfaceFunctionValue is a code list that enumerates the different purposes of a GenericThematicSurface.
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «CodeList»
 |===
 
 [[GenericThematicSurfaceUsageValue-section]]
-[cols="1a"]
+===== GenericThematicSurfaceUsageValue
+
+[cols="1,4",frame=none,grid=none]
 |===
-|*GenericThematicSurfaceUsageValue*
-|[cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! GenericThematicSurfaceUsageValue is a code list that enumerates the different uses of a GenericThematicSurface.
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «CodeList»
-!===
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | GenericThematicSurfaceUsageValue is a code list that enumerates the different uses of a GenericThematicSurface.
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «CodeList»
 |===
 
 [[GenericUnoccupiedSpaceClassValue-section]]
-[cols="1a"]
+===== GenericUnoccupiedSpaceClassValue
+
+[cols="1,4",frame=none,grid=none]
 |===
-|*GenericUnoccupiedSpaceClassValue*
-|[cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! GenericUnoccupiedSpaceClassValue is a code list used to further classify a GenericUnoccupiedSpace.
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «CodeList»
-!===
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | GenericUnoccupiedSpaceClassValue is a code list used to further classify a GenericUnoccupiedSpace.
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «CodeList»
 |===
 
 [[GenericUnoccupiedSpaceFunctionValue-section]]
-[cols="1a"]
+===== GenericUnoccupiedSpaceFunctionValue
+
+[cols="1,4",frame=none,grid=none]
 |===
-|*GenericUnoccupiedSpaceFunctionValue*
-|[cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! GenericUnoccupiedSpaceFunctionValue is a code list that enumerates the different purposes of a GenericUnoccupiedSpace.
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «CodeList»
-!===
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | GenericUnoccupiedSpaceFunctionValue is a code list that enumerates the different purposes of a GenericUnoccupiedSpace.
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «CodeList»
 |===
 
 [[GenericUnoccupiedSpaceUsageValue-section]]
-[cols="1a"]
+===== GenericUnoccupiedSpaceUsageValue
+
+[cols="1,4",frame=none,grid=none]
 |===
-|*GenericUnoccupiedSpaceUsageValue*
-|[cols="1,4",frame=none,grid=none]
-!===
-!{nbsp}{nbsp}{nbsp}{nbsp}Definition: ! GenericUnoccupiedSpaceUsageValue is a code list that enumerates the different uses of a GenericUnoccupiedSpace.
-!{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: !  «CodeList»
-!===
+|{nbsp}{nbsp}{nbsp}{nbsp}Definition: | GenericUnoccupiedSpaceUsageValue is a code list that enumerates the different uses of a GenericUnoccupiedSpace.
+|{nbsp}{nbsp}{nbsp}{nbsp}Stereotype: |  «CodeList»
 |===
 
 ==== Enumerations

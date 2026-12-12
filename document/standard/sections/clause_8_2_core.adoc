@@ -1,0 +1,226 @@
+:sectnums:
+
+[[rc_core_section]]
+=== Core
+
+include::../requirements/requirements_class_core.adoc[]
+
+The CityGML Core module defines the basic concepts and components of city models. This rather large body of work is divided into seven sections. These sections build on each other from the fundamental principles specified by the relevant ISO standards up to the full CityGML model. These sections are summarized in <<citygml-core-table>>.
+
+[[citygml-core-table]]
+.CityGML Core Sections
+[width="90%",cols="2.^,6.^"]
+|===
+|<<ISO-dependencies-section,The Use of ISO Standards>> |Describes the use of the ISO 19100 series of International Standards to provide a foundation to the CityGML model.
+|<<city-objects-section,City Models and City Objects>>|Defines the basic building blocks of the CityGML model.
+|<<space-concepts-section,Space Concept>>|Defines the concepts of space as used in the CityGML model.
+|<<geometry-lod-section,Geometry and LOD>>|Defines the geometry and Levels Of Detail concepts.
+|<<CityGML-section,CityGML Core Model>>|Presents the complete Core model.
+|<<b-e-c-section,Types, Enumerations, and Codelist>> |Defines the little things which make this model work.
+|===
+
+==== Requirements
+
+The CityGML Core defines technology-agnostic concepts. These concepts are then realized in technology-specific Implementation Specifications. The following requirements govern the creation of any CityGML compliant Implementation Specification (IS).
+
+include::../requirements/Core/REQ_Core_Classes.adoc[]
+
+While the CityGML Conceptual Model builds on ISO Standards, there are some restrictions on the use of those standards.
+
+include::../requirements/Core/REQ_Core_ISO.adoc[]
+
+An implementing technology may not be able to support all of the concepts defined in the CityGML Conceptual Model. Alternately, some concepts from the Conceptual Model may be inappropriate for the application domain for which the Implementation Specification was developed. In those cases, elements of the Conceptual Model may be mapped to null elements in the Implementation Specification.
+
+include::../recommendations/Core/PER_Core_Classes.adoc[]
+
+<<core-boundaries-table>> lists the surfaces that are allowed as thematic surface boundaries of the space classes defined in the Core module:
+
+[[core-boundaries-table]]
+.Core space classes and their allowed thematic surface boundaries
+[cols="2,6",options="headers"]
+|===
+^|*Space class* ^|*Allowed space boundaries*
+|AbstractLogicalSpace
+a| * Core::AbstractSpaceBoundary and the subclasses: +
+{nbsp}{nbsp}{nbsp}{nbsp}Core::AbstractThematicSurface, +
+{nbsp}{nbsp}{nbsp}{nbsp}Core::ClosureSurface
+   * Generics::GenericThematicSurface
+   * possible classes from ADEs
+
+|AbstractOccupiedSpace
+a| * Core::AbstractSpaceBoundary and the subclasses: +
+{nbsp}{nbsp}{nbsp}{nbsp}Core::AbstractThematicSurface, +
+{nbsp}{nbsp}{nbsp}{nbsp}Core::ClosureSurface
+   * Generics::GenericThematicSurface
+   * possible classes from ADEs
+
+|AbstractPhysicalSpace
+a| * Core::AbstractSpaceBoundary and the subclasses: +
+{nbsp}{nbsp}{nbsp}{nbsp}Core::AbstractThematicSurface, +
+{nbsp}{nbsp}{nbsp}{nbsp}Core::ClosureSurface
+   * Generics::GenericThematicSurface
+   * possible classes from ADEs
+
+|AbstractSpace
+a| * Core::AbstractSpaceBoundary and the subclasses: +
+{nbsp}{nbsp}{nbsp}{nbsp}Core::AbstractThematicSurface, +
+{nbsp}{nbsp}{nbsp}{nbsp}Core::ClosureSurface
+   * Generics::GenericThematicSurface
+   * possible classes from ADEs
+
+|AbstractUnoccupiedSpace
+a| * Core::AbstractSpaceBoundary and the subclasses: +
+{nbsp}{nbsp}{nbsp}{nbsp}Core::AbstractThematicSurface, +
+{nbsp}{nbsp}{nbsp}{nbsp}Core::ClosureSurface
+   * Generics::GenericThematicSurface
+   * possible classes from ADEs
+|===
+
+Surface boundaries are constrained by the following requirement:
+
+include::../requirements/Core/REQ_Core_Boundaries.adoc[]
+
+The use of extension capabilities by Core elements is constrained by the following requirement:
+
+include::../requirements/Core/REQ_Core_ADE_Use.adoc[]
+
+[[ISO-dependencies-section]]
+==== ISO Dependencies
+
+CityGML builds on the ISO 19100 family of standards. The applicable standards are identified in the diagram in <<ISO-in-CityGML-diagram>>. Data dictionaries are included for all of the ISO-defined classes explicitly referenced in the CityGML UML model. These data dictionaries are provided for the convenience of the user. The ISO standards are the normative source.
+
+[[ISO-in-CityGML-diagram]]
+.Use of ISO Standards in CityGML
+image::figures/Core/ISOandOASISstandardsinCityGML.png[align="center"]
+
+The ISO classes explicitly used in the CityGML UML model are introduced in <<iso-class-table>>. More details about these classes can be found in the Data Dictionary in <<data-dictionary-section>>.
+
+[[iso-class-table]]
+.ISO Classes used in CityGML
+[cols="2,6",options="headers"]
+|===
+^|*Class Name* ^|*Description*
+|<<AnyFeature-section,AnyFeature>> |A generalization of all feature types
+|<<CV_DiscreteGridPointCoverage-section,CV_DiscreteGridPointCoverage>> |A coverage that returns the same feature attribute values for every direct position within any object in its domain.
+|<<DirectPosition-section,Direct Position>> |The coordinates for a position within some coordinate reference system.
+|<<GM_Object-section,GM_Object>> | root class of the geometric object taxonomy.
+|<<GM_MultiCurve-section,GM_MultiCurve>> |An aggregate class containing only instances of GM_OrientableCurve.
+|<<GM_MultiPoint-section,GM_MultiPoint>> |An aggregate class containing only points.
+|<<GM_MultiSurface-section,GM_MultiSurface>> | An aggregate class containing only instances of GM_OrientableSurface.
+|<<GM_Point-section,GM_Point>> |The basic data type for a geometric object consisting of one and only one point.
+|<<GM_Solid-section,GM_Solid>> |The basis for 3-dimensional geometry. The extent of a solid is defined by the boundary surfaces.
+|<<GM_Surface-section,GM_Surface>> |The basis for 2-dimensional geometry.
+|<<GM_Tin-section,GM_Tin>> |A GM_TriangulatedSurface which uses the Delaunay or similar algorithm.
+|<<GM_TriangulatedSurface-section,GM_TriangulatedSurface>> |A GM_PolyhedralSurface that is composed only of triangles
+|<<SC_CRS-section,SC_CRS>> |Coordinate reference system which is usually single but may be compound.
+|<<TM_Position-section,TM_Position>> |A union class that consists of one of the data types listed as its attributes.
+|===
+
+[[city-objects-section]]
+==== City Models and City Objects
+
+City models are virtual representations of real-world cities and landscapes. A city model aggregates different types of objects, which can be city objects, appearances, different versions of the city model, transitions between different versions of the city model, and feature objects. All objects defined in the CityGML CM are features with lifespan. This allows the optional specification of the real-world and database times for the existence of each feature, as is required by the Versioning module (cf. <<rc_versioning_section>>). Features that define thematic concepts related to cities and landscapes, such as building, bridge, water body, or land use, are referred to as city objects. All city objects define properties that describe the objects in more detail. These static properties can be overridden with time-varying data through Dynamizers (cf. <<rc_dynamizer_section>>).
+
+.UML City Models and City Objects
+image::figures/Core/Core-City_models_and_city_objects.png[align="center"]
+
+The City Model and City Object classes defined in the CityGML UML model are introduced in <<Core-city-model-class-table>>. More details about these classes can be found in the Data Dictionary in <<data-dictionary-section>>.
+
+include::../summaries/Core-CityObjects.adoc[]
+
+[[space-concepts-section]]
+==== Space Concept
+
+All city objects are differentiated into spaces and space boundaries. Spaces are entities of volumetric extent in the real world. Buildings, water bodies, trees, rooms, and traffic spaces, for instance, have a volumetric extent. Spaces can be classified into physical spaces and logical spaces. Physical spaces, in turn, can be further classified into occupied spaces and unoccupied spaces.
+
+Space boundaries, in contrast, are entities with areal extent in the real world. Space boundaries can be differentiated into different types of thematic surfaces, such as wall surfaces and roof surfaces.
+
+A detailed introduction to the Space concept can be found in <<overview-section-coremodel>>.
+
+In particular, the classification into OccupiedSpace and UnoccupiedSpace might not always be apparent at first sight. Carports, for instance, represent an OccupiedSpace, although they are not closed and most of the space is free of matter, see <<figure-carport>>. Since a carport is a roofed, immovable structure with the purpose of providing shelter to objects (i.e., cars), carports are frequently represented as buildings in cadastres. Thus, also in CityGML, a carport should be modeled as an instance of the class Building. Since Building is transitively a subclass of OccupiedSpace, a carport is an OccupiedSpace as well. However, only in LOD1, the entire volumetric region covered by the carport would be considered as physically occupied. In LOD1, the occupied space is defined by the entire carport solid (unless a room would be defined in LOD1 that would model the unoccupied part below the roof); whereas in LOD2 and LOD3, the solids represent more realistically the really physically occupied space of the carport. In addition, for all OccupiedSpaces, the normal vectors of the thematic surfaces like the RoofSurface need to point away from the solids, i.e., consistent with the solid geometry.
+
+[[figure-carport]]
+.Representation of a carport as OccupiedSpace in different LODs. The red boxes represent solids, the green area represents a surface. In addition, the normal vectors of the roof solid (in red) and the roof surface (in green) are shown.
+image::images/carport.png[align="center"]
+
+In contrast, a room is a physically unoccupied space. In CityGML, a room is represented by the class BuildingRoom that is a subclass of UnoccupiedSpace. In LOD1, the entire room solid would be considered as unoccupied space, which can contain furniture and installations, though, as is shown in <<figure-room>>. In LOD2 and 3, the solid represents more realistically the really physically unoccupied space of the room (possibly somewhat generalized as indicated in the figure). For all UnoccupiedSpaces, the normal vectors of the bounding thematic surfaces like the InteriorWallSurface need to point inside the object, i.e., opposite to the solid geometry.
+
+[[figure-room]]
+.Representation of a room as UnoccupiedSpace in different LODs. The red boxes represent solids, the green area represents a surface. In addition, the normal vectors of the room solid (in red) and the wall surface (in green) are shown.
+image::images/room.png[align="center"]
+
+The UML diagram of the Space concept classes is depicted in <<core-spaceconcept>>.
+
+[[core-spaceconcept]]
+.UML Space Concepts
+image::figures/Core/Core-Space_concepts.png[align="center"]
+
+The Space Concept classes defined in the CityGML UML model are introduced in <<Core-spatial-class-table>>. More details about these classes can be found in the Data Dictionary in <<data-dictionary-section>>.
+
+include::../summaries/Core-Spatial.adoc[]
+
+[[geometry-lod-section]]
+==== Geometry and LOD
+
+Spaces and space boundaries can have various geometry representations depending on the Levels of Detail (LOD). Spaces can be spatially represented as single points in LOD0, multi-surfaces in LOD0/2/3, solids in LOD1/2/3, and multi-curves in LOD2/3. Space boundaries can be represented as multi-surfaces in LOD0/2/3 and as multi-curves in LOD2/3. All Levels of Detail allow for the representation of the interior of city objects.
+
+The different Levels of Detail are defined in the following way.
+
+* LOD 0: Volumetric real-world objects (Spaces) can be spatially represented by a single point, by a set of curves, or by a set of surfaces. Areal real-world objects (Space Boundaries) can be spatially represented in LOD0 by a set of curves or a set of surfaces. LOD0 surface representations are typically the result of a projection of the shape of a volumetric object onto a plane parallel to the ground, hence, representing a footprint (e.g., a building footprint or a floor plan of the rooms inside a building). LOD0 curve representations are either the result of a projection of the shape of a vertical surface (e.g., a wall surface) onto a grounding plane or the skeleton of a volumetric shape of longitudinal extent such as a road or river segment.
+* LOD 1: Volumetric real-world objects (Spaces) are spatially represented by a vertical extrusion solid, i.e., a solid created from a horizontal footprint by vertical extrusion. Areal real-world objects (Space Boundaries) can be spatially represented in LOD1 by a set of horizontal or vertical surfaces.
+* LOD 2: Volumetric real-world objects (Spaces) can be spatially represented by a set of curves, a set of surfaces, or a single solid geometry. Areal real-world objects (Space Boundaries) can be spatially represented in LOD2 by a set of surfaces. The shape of the real-world object is generalized in LOD2 and smaller details (e.g., bulges, dents, sills, but also structures, like balconies or dormers of buildings) are typically neglected. LOD2 curve representations are skeletons of volumetric shapes of longitudinal extent like an antenna or a chimney.
+* LOD 3: Volumetric real-world objects (Spaces) can be spatially represented by a set of curves, a set of surfaces, or a single solid geometry. Areal real-world objects (Space Boundaries) can be spatially represented in LOD3 by a set of surfaces. LOD3 is the highest level of detail and respective geometries include all available shape details.
+
+In addition, the geometry can also be represented implicitly. The shape is stored only once as a prototypical geometry, which then is re-used or referenced, wherever the corresponding feature occurs in the 3D city model.
+
+The thematic classes, such as building, tunnel, road, land use, water body, or city furniture are defined as subclasses of the space and space boundary classes within the thematic modules. Since all city objects in the thematic modules represent subclasses of the space and space boundary classes, they automatically inherit the geometries defined in the Core module.
+
+The UML diagram of the Geometry and LoD concept classes is depicted in <<core-geometry>>.
+
+[[core-geometry]]
+.UML Geometry and LOD Concepts
+image::figures/Core/Core-Geometry_and_LoD_concept.png[align="center"]
+
+The Geometry and LOD Concept classes defined in the CityGML UML model are introduced in <<Core-geometry-class-table>>. More details about these classes can be found in the Data Dictionary in <<data-dictionary-section>>.
+
+Of particular note is the Implicit Geometry concept. Many of the objects encountered in a city landscape have the same geometry. How many types of street lamps can there be? An Implicit Geometry captures that geometry once, and re-uses that one geometry for all similar street lamp objects.
+
+include::../summaries/Core-Geometry.adoc[]
+
+[[CityGML-section]]
+==== CityGML Core Model
+
+The <<city-objects-section,City Model and City Object>> classes, the <<space-concepts-section,Space Concept>> classes, and the <<geometry-lod-section,Geometry and LOD>> classes define the majority of the CityGML Core module. In addition to these concepts, the Core module also specifies that city objects can have relations to other city objects and that they can have address information. All other modules defined in the CityGML model refer to the Core module.
+
+The UML diagram of the complete Core module is depicted in <<core-uml>>.
+
+[[core-uml]]
+.UML diagram of CityGML’s core module.
+image::figures/Core/Core-Overview.png[align="center"]
+
+<<Core-city-model-class-table>>, <<Core-spatial-class-table>>, and <<Core-geometry-class-table>> introduce already most of the classes of the CityGML Core module. The additional classes required to complete this section of the standard are introduced in <<Core-class-table>>. More details about these classes can be found in the Data Dictionary in <<data-dictionary-section>>.
+
+include::../summaries/Core-CityModel.adoc[]
+
+[[b-e-c-section]]
+==== Data types, Enumerations, and Code lists
+
+The ADE data types provided for in the Core module are illustrated in <<core-uml-ade-types>>.
+
+[[core-uml-ade-types]]
+.ADE classes of the CityGML Core module.
+image::figures/Core/Core-ADE_Data_types.png[align="center"]
+
+The Data Types, Basic Types, Enumerations, Unions, and Code Lists provided for the Core module are illustrated in <<core-uml-codelists>>.
+
+[[core-uml-codelists]]
+.Basic Types, Enumerations, and Codelists from the CityGML Core module.
+image::figures/Core/Core-Basic_Types_Enumerations_Codelists.png[align="center"]
+
+These supporting constructs are defined in the following tables.
+
+include::../summaries/Core-others.adoc[]
+
+==== Additional Information
+
+A detailed discussion of the CityGML Core can be found in the link:http://docs.opengeospatial.org/DRAFTS/20-066.html#ug-model-core-section[OGC CityGML 3.0 Users Guide].

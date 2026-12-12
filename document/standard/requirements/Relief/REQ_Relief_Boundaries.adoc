@@ -1,6 +1,6 @@
-[[req_relief_boundaries]]
-[width="90%",cols="2,6"]
-|===
-^|*Requirement  {counter:req-id}* |*/req/relief/boundaries* 
-2+|<<relief-boundaries-table>> lists the surfaces that are allowed as thematic surface boundaries of the space classes defined in the Relief module. An Implementation Specification SHALL only support the boundaries described in <<relief-boundaries-table>>
-|===
+[requirement,type="general",id="req_relief_boundaries",obligation="requirement"]
+====
+_/req/relief/boundaries_
+
+<<relief-boundaries-table>> lists the surfaces that are allowed as thematic surface boundaries of the space classes defined in the Relief module. An Implementation Specification SHALL only support the boundaries described in <<relief-boundaries-table>>
+====

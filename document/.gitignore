@@ -4,3 +4,34 @@ Archive/**
 
 standard/word_1.bat
 standard/word_2.bat
+
+# Metanorma build output
+standard/CityGML_Conceptual_Model.html
+standard/CityGML_Conceptual_Model.err.html
+standard/CityGML_Conceptual_Model.presentation.xml
+standard/CityGML_Conceptual_Model.xml
+standard/CityGML_Conceptual_Model.pdf
+standard/CityGML_Conceptual_Model.doc
+standard/CityGML_Conceptual_Model.asciidoctor.log.txt
+standard/CityGML_Conceptual_Model.asciidoc.log.txt
+users_guide/CityGML_Conceptual_Model_Users_Guide.html
+users_guide/CityGML_Conceptual_Model_Users_Guide.err.html
+users_guide/CityGML_Conceptual_Model_Users_Guide.presentation.xml
+users_guide/CityGML_Conceptual_Model_Users_Guide.xml
+users_guide/CityGML_Conceptual_Model_Users_Guide.pdf
+users_guide/CityGML_Conceptual_Model_Users_Guide.doc
+users_guide/CityGML_Conceptual_Model_Users_Guide.asciidoctor.log.txt
+.relaton/
+.metanorma-cache/
+standard/relaton/
+users_guide/relaton/
+.claude
+.DS_Store
+*.err.html
+*.presentation.xml
+*.xml
+*.pdf.err
+*.doc
+*.asciidoctor.log.txt
+*.asciidoc.log.txt
+*.abort

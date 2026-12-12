@@ -1,6 +1,6 @@
-[[req_tunnel_boundaries]]
-[width="90%",cols="2,6"]
-|===
-^|*Requirement  {counter:req-id}* |*/req/tunnel/boundaries* 
-2+|<<tunnel-boundaries-table>> lists the surfaces that are allowed as thematic surface boundaries of the space classes defined in the Tunnel module. An Implementation Specification SHALL only support the boundaries described in <<tunnel-boundaries-table>>
-|===
+[requirement,type="general",id="req_tunnel_boundaries",obligation="requirement"]
+====
+_/req/tunnel/boundaries_
+
+<<tunnel-boundaries-table>> lists the surfaces that are allowed as thematic surface boundaries of the space classes defined in the Tunnel module. An Implementation Specification SHALL only support the boundaries described in <<tunnel-boundaries-table>>
+====

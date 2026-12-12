@@ -1,10 +1,15 @@
-[[ats_generics_use]]
-[width="90%",cols="2,6"]
-|===
-^|*Abstract Test {counter:ats-id}* |*/ats/generics/use* 
-^|Test Purpose |To validate that Generics are not used in a way that duplicates or conflicts with feature classes or attributes defined in the Conceptual Model..
-^|Requirement |<<req_generics_use,/req/generics/use>>
-^|Test Method |Manual Inspection
-2+|For all Generics-based classes and attributes defined in the Implementation Specification:
-^|A |Demonstrate that this class or attribute does not duplicate or conflict with any classes or attributes defined in the Conceptual Model.
-|===
+[abstract_test,id="ats_generics_use",obligation="requirement"]
+====
+_/ats/generics/use_
+
+test-purpose:: To validate that Generics are not used in a way that duplicates or conflicts with feature classes or attributes defined in the Conceptual Model..
+
+requirement:: <<req_generics_use>>
+
+test-method:: Manual Inspection
+
+description::
+For all Generics-based classes and attributes defined in the Implementation Specification:
++
+. Demonstrate that this class or attribute does not duplicate or conflict with any classes or attributes defined in the Conceptual Model.
+====

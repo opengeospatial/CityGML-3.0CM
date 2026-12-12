@@ -1,10 +1,15 @@
-[[ats_relief_boundaries]]
-[width="90%",cols="2,6"]
-|===
-^|*Abstract Test {counter:ats-id}* |*/ats/relief/boundaries* 
-^|Test Purpose |To validate that the Implementation Specification does not specify boundaries except as defined in the Conceptual Model.
-^|Requirement |<<req_relief_boundaries,/req/relief/boundaries>>
-^|Test Method |Manual Inspection
-2+|For each UML class defined or referenced in the Relief Package:
-^|A |Validate that the Implementation Specification does not specify boundaries for the UML class except as specified in the Conceptual Model.
-|===
+[abstract_test,id="ats_relief_boundaries",obligation="requirement"]
+====
+_/ats/relief/boundaries_
+
+test-purpose:: To validate that the Implementation Specification does not specify boundaries except as defined in the Conceptual Model.
+
+requirement:: <<req_relief_boundaries>>
+
+test-method:: Manual Inspection
+
+description::
+For each UML class defined or referenced in the Relief Package:
++
+. Validate that the Implementation Specification does not specify boundaries for the UML class except as specified in the Conceptual Model.
+====
