@@ -1,6 +1,6 @@
 [abstract_test,id="ats_Core_iso-restrictions",obligation="requirement"]
 ====
-_/ats/Core/isorestrictions_
+_/conf/Core/isorestrictions_
 
 test-purpose:: To validate that none of the restrictions which the CityGML Conceptual Model imposes on ISO classes are violated by an Implementation Specification.
 

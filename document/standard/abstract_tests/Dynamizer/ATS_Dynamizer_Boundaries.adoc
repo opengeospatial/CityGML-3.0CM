@@ -1,6 +1,6 @@
 [abstract_test,id="ats_dynamizer_boundaries",obligation="requirement"]
 ====
-_/ats/dynamizer/boundaries_
+_/conf/dynamizer/boundaries_
 
 test-purpose:: To validate that the Implementation Specification does not specify boundaries except as defined in the Conceptual Model.
 

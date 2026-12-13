@@ -1,6 +1,6 @@
 [abstract_test,id="ats_ade_uml",obligation="requirement"]
 ====
-_/ats/ade/uml_
+_/conf/ade/uml_
 
 test-purpose:: To validate that Application Domain Extensions (ADE) to the CityGML Conceptual Model are modeled correctly in UML.
 

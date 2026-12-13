@@ -1,6 +1,6 @@
 [abstract_test,id="ats_building_ade_use",obligation="requirement"]
 ====
-_/ats/building/ade/use_
+_/conf/building/ade/use_
 
 test-purpose:: To validate that Application Data Extensions are not used unless conformance with the ADE Requirements Class can be demonstrated.
 

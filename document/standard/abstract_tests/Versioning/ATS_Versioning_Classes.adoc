@@ -1,6 +1,6 @@
 [abstract_test,id="ats_versioning_classes",obligation="requirement"]
 ====
-_/ats/versioning/classes_
+_/conf/versioning/classes_
 
 test-purpose:: To validate that the Implementation Specification correctly implements the UML Classes defined in the Conceptual Model.
 

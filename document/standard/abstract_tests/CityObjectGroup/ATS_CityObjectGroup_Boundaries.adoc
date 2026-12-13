@@ -1,6 +1,6 @@
 [abstract_test,id="ats_cityobjectgroup_boundaries",obligation="requirement"]
 ====
-_/ats/cityobjectgroup/boundaries_
+_/conf/cityobjectgroup/boundaries_
 
 test-purpose:: To validate that the Implementation Specification does not specify boundaries except as defined in the Conceptual Model.
 

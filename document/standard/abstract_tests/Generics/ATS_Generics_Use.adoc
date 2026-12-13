@@ -1,6 +1,6 @@
 [abstract_test,id="ats_generics_use",obligation="requirement"]
 ====
-_/ats/generics/use_
+_/conf/generics/use_
 
 test-purpose:: To validate that Generics are not used in a way that duplicates or conflicts with feature classes or attributes defined in the Conceptual Model..
 

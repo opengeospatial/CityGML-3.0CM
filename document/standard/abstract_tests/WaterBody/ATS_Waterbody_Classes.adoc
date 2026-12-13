@@ -1,6 +1,6 @@
 [abstract_test,id="ats_waterbody_classes",obligation="requirement"]
 ====
-_/ats/waterbody/classes_
+_/conf/waterbody/classes_
 
 test-purpose:: To validate that the Implementation Specification correctly implements the UML Classes defined in the Conceptual Model.
 
