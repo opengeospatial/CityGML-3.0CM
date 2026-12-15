@@ -52,7 +52,15 @@ a| * Construction::AbstractConstructionSurface and all subclasses, i.e. +
    * possible classes from ADEs
 
 |AbstractBuildingSubdivision
-a|No boundaries allowed
+a| * Construction::AbstractConstructionSurface and all subclasses, i.e. +
+{nbsp}{nbsp}{nbsp}{nbsp} Construction::GroundSurface, +
+{nbsp}{nbsp}{nbsp}{nbsp} Construction::RoofSurface, +
+{nbsp}{nbsp}{nbsp}{nbsp} Construction::CeilingSurface, +
+{nbsp}{nbsp}{nbsp}{nbsp} Construction::OuterCeilingSurface, +
+{nbsp}{nbsp}{nbsp}{nbsp} Construction::FloorSurface, +
+{nbsp}{nbsp}{nbsp}{nbsp} Construction::OuterFloorSurface, +
+{nbsp}{nbsp}{nbsp}{nbsp} Construction::WallSurface, +
+{nbsp}{nbsp}{nbsp}{nbsp} Construction::InteriorWallSurface 
 
 |Building
 a| * Construction::AbstractConstructionSurface and all subclasses, i.e. +
