@@ -1,6 +1,6 @@
 [abstract_test,id="ats_landuse_classes",obligation="requirement"]
 ====
-_/ats/landuse/classes_
+_/conf/landuse/classes_
 
 test-purpose:: To validate that the Implementation Specification correctly implements the UML Classes defined in the Conceptual Model.
 

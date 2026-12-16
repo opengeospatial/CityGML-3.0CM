@@ -1,6 +1,6 @@
 [abstract_test,id="ats_waterbody_boundaries",obligation="requirement"]
 ====
-_/ats/waterbody/boundaries_
+_/conf/waterbody/boundaries_
 
 test-purpose:: To validate that the Implementation Specification does not specify boundaries except as defined in the Conceptual Model.
 

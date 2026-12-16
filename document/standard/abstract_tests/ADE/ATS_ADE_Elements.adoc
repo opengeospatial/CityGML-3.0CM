@@ -1,6 +1,6 @@
 [abstract_test,id="ats_ade_elements",obligation="requirement"]
 ====
-_/ats/ade/elements_
+_/conf/ade/elements_
 
 test-purpose:: To validate that Application Domain Extension s (ADE) to the CityGML Conceptual Model are implemented correctly.
 

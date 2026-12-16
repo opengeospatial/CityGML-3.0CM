@@ -1,6 +1,6 @@
 [abstract_test,id="ats_tunnel_boundaries",obligation="requirement"]
 ====
-_/ats/tunnel/boundaries_
+_/conf/tunnel/boundaries_
 
 test-purpose:: To validate that the Implementation Specification does not specify boundaries except as defined in the Conceptual Model.
 

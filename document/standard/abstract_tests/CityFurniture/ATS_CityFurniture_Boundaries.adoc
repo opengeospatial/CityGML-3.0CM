@@ -1,6 +1,6 @@
 [abstract_test,id="ats_cityfurniture_boundaries",obligation="requirement"]
 ====
-_/ats/cityfurniture/boundaries_
+_/conf/cityfurniture/boundaries_
 
 test-purpose:: To validate that the Implementation Specification does not specify boundaries except as defined in the Conceptual Model.
 

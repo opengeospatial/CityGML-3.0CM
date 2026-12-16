@@ -1,6 +1,6 @@
 [abstract_test,id="ats_landuse_boundaries",obligation="requirement"]
 ====
-_/ats/landuse/boundaries_
+_/conf/landuse/boundaries_
 
 test-purpose:: To validate that the Implementation Specification does not specify boundaries except as defined in the Conceptual Model.
 

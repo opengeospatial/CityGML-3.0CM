@@ -1,6 +1,6 @@
 [abstract_test,id="ats_pointcloud_classes",obligation="requirement"]
 ====
-_/ats/pointcloud/classes_
+_/conf/pointcloud/classes_
 
 test-purpose:: To validate that the Implementation Specification correctly implements the UML Classes defined in the Conceptual Model.
 

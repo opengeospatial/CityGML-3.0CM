@@ -1,6 +1,6 @@
 [abstract_test,id="ats_waterbody_ade_use",obligation="requirement"]
 ====
-_/ats/waterbody/ade/use_
+_/conf/waterbody/ade/use_
 
 test-purpose:: To validate that Application Data Extensions are not used unless conformance with the ADE Requirements Class can be demonstrated.
 
