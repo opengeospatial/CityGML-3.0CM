@@ -11,10 +11,10 @@ Buildings can contain installations and furniture. Installations are permanent p
 
 Buildings can be bounded by different types of surfaces. In this way, the outer façade of buildings can be differentiated semantically into wall surfaces, roof surfaces, ground surfaces, outer floor surfaces, and outer ceiling surfaces, whereas the visible surface of rooms can be structured into interior wall surfaces, floor surfaces, and ceiling surfaces. Furthermore, the openings of buildings, i.e. windows and doors, can be represented including their corresponding surfaces.
 
-The UML diagram of the building module is depicted in <<building-uml>>. The Building module inherits concepts from the Construction module (cf. <<rc_construction_section>>). The Construction module defines objects that are common to all types of construction, such as the different surface types and the openings. A detailed discussion of the Requirements Class Building can be found in the link:http://docs.opengeospatial.org/DRAFTS/20-066.html#ug-model-building-section[CityGML 3.0 Users Guide].
+The UML diagram of the building module is depicted in <<building-uml,UML diagram of CityGML’s building model.>>. The Building module inherits concepts from the Construction module (cf. <<rc_construction_section>>). The Construction module defines objects that are common to all types of construction, such as the different surface types and the openings. A detailed discussion of the Requirements Class Building can be found in the link:http://docs.opengeospatial.org/DRAFTS/20-066.html#ug-model-building-section[CityGML 3.0 Users Guide].
 
 [[building-uml]]
-.UML diagram of CityGML’s building model.
+.UML diagram of CityGML’s building model. Please note: The association with the role “boundary” is provided in the UML diagram for illustration purposes only. The association is defined in the Core module for the class AbstractSpace. All classes in the Building module that are subclasses of AbstractSpace automatically inherit this association.
 
 image::figures/Building.png[align="center"]
 
