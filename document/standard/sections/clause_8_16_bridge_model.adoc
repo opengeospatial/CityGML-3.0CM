@@ -10,10 +10,10 @@ The free space inside bridges is represented by rooms, which allows a virtual ac
 Bridges can contain installations and furniture. Installations are permanent parts of a bridge that strongly affect the outer or inner appearance of the bridge and that cannot be moved. Examples are stairways, signals, railings, and lamps. Furniture, in contrast, represent moveable objects of a bridge, like signs, art works, and benches.
 Bridges can be bounded by different types of surfaces. In this way, the outer structure of bridges can be differentiated semantically into wall surfaces, roof surfaces, ground surfaces, outer floor surfaces, and outer ceiling surfaces, whereas the visible surface of rooms can be structured into interior wall surfaces, floor surfaces, and ceiling surfaces. Furthermore, the openings of bridges, i.e., windows and doors, can be represented including their corresponding surfaces.
 
-The UML diagram of the Bridge module is depicted in <<bridge-uml>>. The Bridge module inherits concepts from the Construction module (cf. <<rc_construction_section>>). The Construction module defines objects that are common to all types of construction, such as the different surface types and the openings. A detailed discussion of Requirements Class Bridge can be found in the link:http://docs.opengeospatial.org/DRAFTS/20-066.html#ug-model-bridge-section[CityGML 3.0 Users Guide].
+The UML diagram of the Bridge module is depicted in <<bridge-uml,UML diagram of the Bridge Model.>>. The Bridge module inherits concepts from the Construction module (cf. <<rc_construction_section>>). The Construction module defines objects that are common to all types of construction, such as the different surface types and the openings. A detailed discussion of Requirements Class Bridge can be found in the link:http://docs.opengeospatial.org/DRAFTS/20-066.html#ug-model-bridge-section[CityGML 3.0 Users Guide].
 
 [[bridge-uml]]
-.UML diagram of the Bridge Model.
+.UML diagram of the Bridge Model. Please note: The association with the role “boundary” is provided in the UML diagram for illustration purposes only. The association is defined in the Core module for the class AbstractSpace. All classes in the Bridge module that are subclasses of AbstractSpace automatically inherit this association.
 
 image::figures/Bridge.png[align="center"]
 
